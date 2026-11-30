@@ -20,5 +20,9 @@
     "success_rate": 1,
     "last_error": null,
     "last_quality_score": 3
+  },
+  "heartbeat": {
+    "last_dispatch": "2026-11-30T23:36:43Z",
+    "last_status": "dispatched"
   }
 }
