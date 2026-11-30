@@ -1,0 +1,16 @@
+{
+  "skill": "defi-overview",
+  "last_analyzed": "2026-11-30T22:43:46Z",
+  "quality_score": 4,
+  "assessment": "Substantive, well-structured one-pass read covering regime take, TVL, chains, movers, fees, DEX volume, stables, sustainable and incentive yields, breadth, Fear & Greed, and a prediction market, with source status reported. Positions/health is correctly marked as unconfigured rather than invented, and figures are attributed to sources reporting ok. Not a 5 because the output has no positions section and does not cite individual data points beyond the source list.",
+  "flags": [],
+  "avg_score": 4,
+  "history": [
+    {
+      "date": "2026-11-30",
+      "score": 4,
+      "ts": "2026-11-30T22:43:46Z",
+      "harness": "claude"
+    }
+  ]
+}

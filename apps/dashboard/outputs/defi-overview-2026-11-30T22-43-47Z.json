@@ -1,0 +1,612 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "defi-overview",
+        "description": "Crypto - 2026-11-30"
+      },
+      "children": [
+        "main"
+      ]
+    },
+    "main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "header",
+        "take_section",
+        "sep1",
+        "tvl_section",
+        "sep2",
+        "movers_section",
+        "sep3",
+        "fees_section",
+        "sep4",
+        "dex_section",
+        "sep5",
+        "stables_section",
+        "sep6",
+        "real_section",
+        "sep7",
+        "incent_section",
+        "sep8",
+        "macro_section",
+        "sep9",
+        "footer"
+      ]
+    },
+    "header": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "header_text",
+        "header_summary",
+        "badges"
+      ]
+    },
+    "header_text": {
+      "type": "Heading",
+      "props": {
+        "text": "Crypto - 2026-11-30",
+        "level": "h2"
+      }
+    },
+    "header_summary": {
+      "type": "Text",
+      "props": {
+        "text": "risk-off (conviction medium) | DeFi Mixed: TVL -1.5%, DEX volume +12%, stables slipping",
+        "variant": "lead"
+      }
+    },
+    "badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge_riskoff",
+        "badge_conviction"
+      ]
+    },
+    "badge_riskoff": {
+      "type": "Badge",
+      "props": {
+        "text": "risk-off",
+        "variant": "destructive"
+      }
+    },
+    "badge_conviction": {
+      "type": "Badge",
+      "props": {
+        "text": "conviction: medium",
+        "variant": "outline"
+      }
+    },
+    "take_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "take_text",
+        "evidence_text",
+        "fng_progress"
+      ]
+    },
+    "take_text": {
+      "type": "Text",
+      "props": {
+        "text": "Take: risk-off - BTC -0.8% 24h / -3.7% 7d, only 5/20 majors green on 7d.",
+        "variant": "lead"
+      }
+    },
+    "evidence_text": {
+      "type": "Text",
+      "props": {
+        "text": "Evidence: Fear & Greed 19 (Extreme Fear), up from 11.",
+        "variant": "body"
+      }
+    },
+    "fng_progress": {
+      "type": "Progress",
+      "props": {
+        "value": 19,
+        "max": 100,
+        "label": "Fear & Greed: 19 (Extreme Fear)"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "tvl_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "tvl_stat",
+        "chains_heading",
+        "chains_table"
+      ]
+    },
+    "tvl_stat": {
+      "type": "Stat",
+      "props": {
+        "label": "TVL (ex-CEX)",
+        "value": "~$199B",
+        "delta": "-1.5% 24h",
+        "trend": "down"
+      }
+    },
+    "chains_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Top chains",
+        "level": "h3"
+      }
+    },
+    "chains_table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Rank",
+          "Chain",
+          "TVL"
+        ],
+        "rows": [
+          [
+            "1",
+            "Ethereum",
+            "$35.9B"
+          ],
+          [
+            "2",
+            "Solana",
+            "$4.6B"
+          ],
+          [
+            "3",
+            "Base",
+            "$4.6B"
+          ]
+        ]
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "movers_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "movers_heading",
+        "babylon_stat",
+        "babylon_note"
+      ]
+    },
+    "movers_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Movers",
+        "level": "h3"
+      }
+    },
+    "babylon_stat": {
+      "type": "Stat",
+      "props": {
+        "label": "↓ Babylon Protocol",
+        "value": "$888M left",
+        "delta": "-41.6%",
+        "trend": "down"
+      }
+    },
+    "babylon_note": {
+      "type": "Text",
+      "props": {
+        "text": "No obvious catalyst",
+        "variant": "caption"
+      }
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "fees_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "fees_heading",
+        "fees_table"
+      ]
+    },
+    "fees_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Fees leaders (24h)",
+        "level": "h3"
+      }
+    },
+    "fees_table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Rank",
+          "Protocol",
+          "Fees (24h)",
+          "Change"
+        ],
+        "rows": [
+          [
+            "1",
+            "Tether",
+            "$16.9M",
+            "flat"
+          ],
+          [
+            "2",
+            "Circle USDC",
+            "$6.8M",
+            "+0.3%"
+          ],
+          [
+            "3",
+            "Polymarket US",
+            "$4.2M",
+            "-8%"
+          ],
+          [
+            "-",
+            "Hyperliquid Perps",
+            "$3.0M",
+            "+102% d/d"
+          ]
+        ]
+      }
+    },
+    "sep4": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "dex_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "dex_heading",
+        "dex_stat",
+        "dex_7d",
+        "dex_table"
+      ]
+    },
+    "dex_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "DEX volume",
+        "level": "h3"
+      }
+    },
+    "dex_stat": {
+      "type": "Stat",
+      "props": {
+        "label": "24h volume",
+        "value": "$5.9B",
+        "delta": "+12%",
+        "trend": "up"
+      }
+    },
+    "dex_7d": {
+      "type": "Text",
+      "props": {
+        "text": "7d: -4.5%",
+        "variant": "caption"
+      }
+    },
+    "dex_table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Top protocol",
+          "24h volume"
+        ],
+        "rows": [
+          [
+            "Uniswap V3",
+            "$0.97B"
+          ],
+          [
+            "Aerodrome Slipstream",
+            "$0.84B"
+          ],
+          [
+            "Uniswap V4",
+            "$0.82B"
+          ]
+        ]
+      }
+    },
+    "sep5": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "stables_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "stables_heading",
+        "stables_stat",
+        "stables_note"
+      ]
+    },
+    "stables_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Stables",
+        "level": "h3"
+      }
+    },
+    "stables_stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Stablecoin supply",
+        "value": "$281B",
+        "delta": "-0.2%",
+        "trend": "down"
+      }
+    },
+    "stables_note": {
+      "type": "Text",
+      "props": {
+        "text": "USDS -2.1% notable",
+        "variant": "body"
+      }
+    },
+    "sep6": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "real_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "real_heading",
+        "real_table"
+      ]
+    },
+    "real_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Real yield (sustainable, ≥$10M)",
+        "level": "h3"
+      }
+    },
+    "real_table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Pool",
+          "Chain",
+          "apyBase",
+          "TVL"
+        ],
+        "rows": [
+          [
+            "WBTC-USDT (Uniswap v3)",
+            "ETH",
+            "43%",
+            "$29M"
+          ],
+          [
+            "USDC-WETH (Uniswap v3)",
+            "ETH",
+            "30%",
+            "$45M"
+          ],
+          [
+            "WETH-USDT (Uniswap v3)",
+            "ETH",
+            "19%",
+            "$57M"
+          ]
+        ]
+      }
+    },
+    "sep7": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "incent_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "incent_heading",
+        "incent_table"
+      ]
+    },
+    "incent_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Incentive yield (≥$25M)",
+        "level": "h3"
+      }
+    },
+    "incent_table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Pool",
+          "Chain / Protocol",
+          "apy (via rewards)",
+          "TVL"
+        ],
+        "rows": [
+          [
+            "SKY (Sky lending)",
+            "ETH",
+            "13.9%",
+            "$288M"
+          ],
+          [
+            "GPYUSDSE (Morpho)",
+            "Stable",
+            "9.0%",
+            "$88M"
+          ]
+        ]
+      }
+    },
+    "sep8": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "macro_section": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "macro_heading",
+        "macro_grid",
+        "fng_badge",
+        "poly_progress"
+      ]
+    },
+    "macro_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Macro",
+        "level": "h3"
+      }
+    },
+    "macro_grid": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "sm"
+      },
+      "children": [
+        "btc_stat",
+        "eth_stat",
+        "breadth_stat"
+      ]
+    },
+    "btc_stat": {
+      "type": "Stat",
+      "props": {
+        "label": "BTC",
+        "value": "$58.9k",
+        "delta": "-0.8%",
+        "trend": "down"
+      }
+    },
+    "eth_stat": {
+      "type": "Stat",
+      "props": {
+        "label": "ETH",
+        "value": "$1,651",
+        "delta": "+0.9%",
+        "trend": "up"
+      }
+    },
+    "breadth_stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Breadth (24h)",
+        "value": "11/20"
+      }
+    },
+    "fng_badge": {
+      "type": "Badge",
+      "props": {
+        "text": "F&G 19",
+        "variant": "secondary"
+      }
+    },
+    "poly_progress": {
+      "type": "Progress",
+      "props": {
+        "value": 33,
+        "max": 100,
+        "label": "\"Bitcoin dips to $50k by Dec 31\" YES 33%"
+      }
+    },
+    "sep9": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "footer": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "sources_text",
+        "positions_text"
+      ]
+    },
+    "sources_text": {
+      "type": "Text",
+      "props": {
+        "text": "sources: llama=ok coingecko=ok fng=ok polymarket=ok websearch=skipped",
+        "variant": "caption"
+      }
+    },
+    "positions_text": {
+      "type": "Text",
+      "props": {
+        "text": "positions: DEFI_MONITOR_NO_CONFIG_",
+        "variant": "caption"
+      }
+    }
+  }
+}
