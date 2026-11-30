@@ -1,3 +1,4 @@
 date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-11-30,defi-overview,claude-sonnet-5-5,16,9004,299314,37661
 2026-11-30,digest,claude-haiku-5-5,14,2400,226382,28333
+2026-11-30,heartbeat,claude-sonnet-5-5,12,2689,192332,28941
