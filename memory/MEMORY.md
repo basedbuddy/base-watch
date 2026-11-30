@@ -11,6 +11,7 @@
 ## Recent Digests
 | Date | Type | Key Topics |
 |------|------|------------|
+| 2026-11-30 | Base chain ecosystem (no digest sent) | DIGEST_FETCH_EMPTY, xAI key rejected, Denim 11-05 |
 
 ## Skills Built
 | Skill | Date | Notes |

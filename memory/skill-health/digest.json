@@ -1,0 +1,16 @@
+{
+  "skill": "digest",
+  "last_analyzed": "2026-11-30T23:00:09Z",
+  "quality_score": 3,
+  "assessment": "Correct no-op: nothing passed the 36-hour filter, so no digest was sent. It honestly reports the failed xAI call and cites older Forklog items as out of window, but the output is thin and its sources are not independently checkable here.",
+  "flags": [],
+  "avg_score": 3,
+  "history": [
+    {
+      "date": "2026-11-30",
+      "score": 3,
+      "ts": "2026-11-30T23:00:09Z",
+      "harness": "claude"
+    }
+  ]
+}
