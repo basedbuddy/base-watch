@@ -1,0 +1,209 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner",
+        "description": "5 Base drafts ready"
+      },
+      "children": [
+        "intro",
+        "sep1",
+        "h_drafts",
+        "list",
+        "sep2",
+        "alert"
+      ]
+    },
+    "intro": {
+      "type": "Text",
+      "props": {
+        "text": "5 Base drafts ready in drafts/2026-11-30.md",
+        "variant": "lead"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "h_drafts": {
+      "type": "Heading",
+      "props": {
+        "text": "Drafts",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "list": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "d1",
+        "d2",
+        "d3",
+        "d4",
+        "d5"
+      ]
+    },
+    "d1": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "b1",
+        "t1"
+      ]
+    },
+    "b1": {
+      "type": "Badge",
+      "props": {
+        "text": "1",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "t1": {
+      "type": "Text",
+      "props": {
+        "text": "Numbers",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "d2": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "b2",
+        "t2"
+      ]
+    },
+    "b2": {
+      "type": "Badge",
+      "props": {
+        "text": "2",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "t2": {
+      "type": "Text",
+      "props": {
+        "text": "Tokenized stocks",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "d3": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "b3",
+        "t3"
+      ]
+    },
+    "b3": {
+      "type": "Badge",
+      "props": {
+        "text": "3",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "t3": {
+      "type": "Text",
+      "props": {
+        "text": "B20 milestone",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "d4": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "b4",
+        "t4"
+      ]
+    },
+    "b4": {
+      "type": "Badge",
+      "props": {
+        "text": "4",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "t4": {
+      "type": "Text",
+      "props": {
+        "text": "Agentic question",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "d5": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "b5",
+        "t5"
+      ]
+    },
+    "b5": {
+      "type": "Badge",
+      "props": {
+        "text": "5",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "t5": {
+      "type": "Text",
+      "props": {
+        "text": "Thread outline",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Draft text not included",
+        "message": "This notification lists the five draft topics only. The full draft text is in drafts/2026-11-30.md and was not provided, so it has not been transcribed here.",
+        "type": "warning"
+      },
+      "children": []
+    }
+  }
+}

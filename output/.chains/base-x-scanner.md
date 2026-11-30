@@ -1,0 +1,1 @@
+base-x-scanner: 5 Base drafts ready in drafts/2026-11-30.md (numbers, tokenized stocks, B20 milestone, agentic question, thread outline)
