@@ -1,0 +1,96 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner"
+      },
+      "children": [
+        "summary",
+        "stats",
+        "sep",
+        "added_heading",
+        "item_superform",
+        "item_thanksgiving",
+        "note"
+      ]
+    },
+    "summary": {
+      "type": "Text",
+      "props": {
+        "text": "5 drafts total in drafts/2026-12-01.md (2 added: Superform SuperStocks, Thanksgiving tokenised stock share).",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat_drafts",
+        "stat_added"
+      ]
+    },
+    "stat_drafts": {
+      "type": "Stat",
+      "props": {
+        "label": "Drafts total",
+        "value": "5"
+      },
+      "children": []
+    },
+    "stat_added": {
+      "type": "Stat",
+      "props": {
+        "label": "Added",
+        "value": "2"
+      },
+      "children": []
+    },
+    "sep": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "added_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Added",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "item_superform": {
+      "type": "Badge",
+      "props": {
+        "text": "Superform SuperStocks",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "item_thanksgiving": {
+      "type": "Badge",
+      "props": {
+        "text": "Thanksgiving tokenised stock share",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "note": {
+      "type": "Alert",
+      "props": {
+        "title": "Thin day",
+        "message": "Thin day.",
+        "type": "info"
+      },
+      "children": []
+    }
+  }
+}

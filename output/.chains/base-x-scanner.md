@@ -1,1 +1,1 @@
-base-x-scanner: 3 drafts ready in drafts/2026-12-01.md (B20 weekly high, CoW Swap spotlight, question). Thin day; DefiLlama page 403 so no numbers used.
+base-x-scanner: 5 drafts total in drafts/2026-12-01.md (2 added: Superform SuperStocks, Thanksgiving tokenised stock share). Thin day.
