@@ -1,0 +1,111 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-numbers"
+      },
+      "children": [
+        "summary",
+        "sep1",
+        "dateHeading",
+        "stats",
+        "sep2",
+        "fixNote",
+        "cardsNote"
+      ]
+    },
+    "summary": {
+      "type": "Text",
+      "props": {
+        "text": "Refreshed 2 drafts in drafts/numbers-2026-12-01.md.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "dateHeading": {
+      "type": "Heading",
+      "props": {
+        "text": "Nov 30",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "stats": {
+      "type": "Grid",
+      "props": {
+        "columns": 3,
+        "gap": "md"
+      },
+      "children": [
+        "tvl",
+        "txs",
+        "daa"
+      ]
+    },
+    "tvl": {
+      "type": "Stat",
+      "props": {
+        "label": "TVL",
+        "value": "$5.00B",
+        "delta": "+8.6%",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "txs": {
+      "type": "Stat",
+      "props": {
+        "label": "Txs",
+        "value": "10.05M",
+        "delta": "+28.2%",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "daa": {
+      "type": "Stat",
+      "props": {
+        "label": "DAA",
+        "value": "315K",
+        "delta": "+27.4%",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "fixNote": {
+      "type": "Alert",
+      "props": {
+        "title": "Date mislabel fixed",
+        "message": "Fixed an earlier date mislabel.",
+        "type": "info"
+      },
+      "children": []
+    },
+    "cardsNote": {
+      "type": "Alert",
+      "props": {
+        "title": "No cards",
+        "message": "No cards (pip blocked).",
+        "type": "warning"
+      },
+      "children": []
+    }
+  }
+}
