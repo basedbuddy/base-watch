@@ -1,4 +1,4 @@
-![Based Buddy](base-banner.png)
+![Based Buddy](https://raw.githubusercontent.com/basedbuddy/base-watch/main/base-banner.png)
 
 # 🟦 base-watch
 
