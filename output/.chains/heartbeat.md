@@ -1,16 +1,12 @@
 HEARTBEAT_OK · STATUS_PAGE=OK
 
-Nothing needs attention, so I sent no notification.
+The fleet is healthy, so I sent no notification.
 
-- **Skills:** `digest` and `defi-overview` each ran once today and succeeded. No skill is failed, stuck or degraded.
-- **Heartbeat:** it has no entry in `memory/cron-state.json` yet, so its row shows as dispatched.
-- **PRs and issues:** there are no open PRs, no urgent issues, and no open entries in `memory/issues/INDEX.md`.
-- **Memory:** nothing in `memory/MEMORY.md` is flagged for follow-up.
-- **xAI key:** `digest` already logged the rejected `XAI_API_KEY` (http-400) earlier today. I didn't re-report it.
-- **Token pulse:** I left this section out because there is no `token-report-*.md` file.
-- **Enabled skills:** `aeon.yml` lists `digest` and `defi-overview` as disabled, but both ran today. I listed them on the status page alongside `heartbeat`.
+- **Skills:** All 3 enabled skills (`base-x-scanner`, `base-numbers`, `heartbeat`) last succeeded, with 0 consecutive failures and a 100% success rate. None are stuck or missing.
+- **GitHub and memory:** There are no open PRs, no urgent issues, and no open issues in `memory/issues/INDEX.md`. Nothing in memory needs follow-up.
+- **Token pulse:** I left the section out because there is no `token-report` file.
 
 ## Summary
-- Rewrote `docs/status.md`: overall 🟢 OK, updated 2026-11-30 23:37 UTC, next run is heartbeat at 08:00 UTC.
-- Added a `### heartbeat` entry (`mode: ambient`) to `memory/logs/2026-11-30.md`.
-- No follow-up is needed. The `XAI_API_KEY` secret is still invalid, as `digest` already logged.
+- Rewrote `docs/status.md` with Overall 🟢 OK, updated 2026-12-01 10:17 UTC, and next run `base-x-scanner` at 12:00 UTC.
+- Appended a `### heartbeat` entry (`mode: ambient`) to `memory/logs/2026-12-01.md`.
+- No follow-up needed.
