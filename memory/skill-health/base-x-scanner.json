@@ -1,12 +1,10 @@
 {
   "skill": "base-x-scanner",
-  "last_analyzed": "2026-12-01T00:58:24Z",
-  "quality_score": 2,
-  "assessment": "Completed run with a count and file pointer, but the draft content is not in the output, so the Superform and tokenised-stock drafts cannot be checked against DefiLlama or the source posts.",
-  "flags": [
-    "low_quality"
-  ],
-  "avg_score": 2.33,
+  "last_analyzed": "2026-12-01T01:33:49Z",
+  "quality_score": 3,
+  "assessment": "Correctly handled a legitimate no-change scan: it logged BASEWATCH_NONE, sent no notify, and gave internally consistent feed timestamps and draft state, but adds little new substance and restates draft figures such as the 46% claim that it does not verify.",
+  "flags": [],
+  "avg_score": 2.5,
   "history": [
     {
       "date": "2026-11-30",
@@ -24,6 +22,12 @@
       "date": "2026-12-01",
       "score": 2,
       "ts": "2026-12-01T00:58:24Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-01",
+      "score": 3,
+      "ts": "2026-12-01T01:33:49Z",
       "harness": "claude"
     }
   ]

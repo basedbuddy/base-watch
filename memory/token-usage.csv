@@ -7,3 +7,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-12-01,base-numbers,claude-sonnet-5-5,16,5685,250229,25323
 2026-12-01,base-x-scanner,claude-sonnet-5-5,16,4258,274318,30539
 2026-12-01,base-numbers,claude-sonnet-5-5,10,2734,147672,24743
+2026-12-01,base-x-scanner,claude-sonnet-5-5,16,2338,256466,24239
