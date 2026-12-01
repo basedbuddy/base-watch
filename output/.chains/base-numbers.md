@@ -1,0 +1,1 @@
+base-numbers: 2 draft posts ready in drafts/numbers-2026-12-01.md (DEX 24h $1.04B +21%, TVL $4.60B, txs 7.84M). Needs approval.

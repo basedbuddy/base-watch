@@ -1,0 +1,80 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-numbers"
+      },
+      "children": [
+        "draftText",
+        "metrics",
+        "sep",
+        "approval"
+      ]
+    },
+    "draftText": {
+      "type": "Text",
+      "props": {
+        "text": "2 draft posts ready in drafts/numbers-2026-12-01.md",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "metrics": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "statDex",
+        "statTvl",
+        "statTxs"
+      ]
+    },
+    "statDex": {
+      "type": "Stat",
+      "props": {
+        "label": "DEX 24h",
+        "value": "$1.04B",
+        "delta": "+21%",
+        "trend": "up"
+      },
+      "children": []
+    },
+    "statTvl": {
+      "type": "Stat",
+      "props": {
+        "label": "TVL",
+        "value": "$4.60B"
+      },
+      "children": []
+    },
+    "statTxs": {
+      "type": "Stat",
+      "props": {
+        "label": "Txs",
+        "value": "7.84M"
+      },
+      "children": []
+    },
+    "sep": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "approval": {
+      "type": "Alert",
+      "props": {
+        "title": "Needs approval",
+        "message": "2 draft posts are waiting for approval.",
+        "type": "warning"
+      },
+      "children": []
+    }
+  }
+}
