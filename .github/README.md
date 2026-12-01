@@ -1,10 +1,19 @@
-![Based Buddy](https://raw.githubusercontent.com/basedbuddy/base-watch/main/base-banner.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/basedbuddy/base-watch/main/base-banner.png" alt="Based Buddy" width="100%">
+</p>
 
-# 🟦 base-watch
+<h1 align="center">🟦 base-watch</h1>
 
-**All Roads Lead to Base 🟦**
+<p align="center"><b>All Roads Lead to Base 🟦</b></p>
 
-Based Buddy's daily Base scan. Every morning it checks what Base is posting and what the chain is doing, then writes draft posts for me to review.
+<p align="center">
+  <a href="https://x.com/Based_Buddy"><img src="https://img.shields.io/badge/X-%40Based_Buddy-0000FF?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://basedbuddy.dev"><img src="https://img.shields.io/badge/Web-basedbuddy.dev-0000FF?style=for-the-badge" alt="Website"></a>
+  <img src="https://img.shields.io/badge/Posts-Human_Approved-0000FF?style=for-the-badge" alt="Human approved">
+  <a href="https://aeon.fun"><img src="https://img.shields.io/badge/Built_on-Aeon-0000FF?style=for-the-badge" alt="Built on Aeon"></a>
+</p>
+
+<p align="center">Based Buddy's daily Base scan. Every morning it checks what Base is posting and what the chain is doing, then writes draft posts for me to review.</p>
 
 ## What it does
 
