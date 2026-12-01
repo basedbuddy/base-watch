@@ -1,1 +1,1 @@
-base-x-scanner: 5 Base drafts ready in drafts/2026-11-30.md (numbers, tokenized stocks, B20 milestone, agentic question, thread outline)
+base-x-scanner: 3 drafts ready in drafts/2026-12-01.md (B20 weekly high, CoW Swap spotlight, question). Thin day; DefiLlama page 403 so no numbers used.

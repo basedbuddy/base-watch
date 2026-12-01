@@ -1,0 +1,88 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner",
+        "description": "3 drafts ready in drafts/2026-12-01.md"
+      },
+      "children": [
+        "summary",
+        "drafts_label",
+        "drafts_row",
+        "sep",
+        "alert"
+      ]
+    },
+    "summary": {
+      "type": "Text",
+      "props": {
+        "text": "3 drafts ready in drafts/2026-12-01.md (B20 weekly high, CoW Swap spotlight, question). Thin day; DefiLlama page 403 so no numbers used.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "drafts_label": {
+      "type": "Text",
+      "props": {
+        "text": "Drafts",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "drafts_row": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge_b20",
+        "badge_cow",
+        "badge_question"
+      ]
+    },
+    "badge_b20": {
+      "type": "Badge",
+      "props": {
+        "text": "B20 weekly high",
+        "variant": "default"
+      },
+      "children": []
+    },
+    "badge_cow": {
+      "type": "Badge",
+      "props": {
+        "text": "CoW Swap spotlight",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "badge_question": {
+      "type": "Badge",
+      "props": {
+        "text": "Question",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "sep": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Thin day",
+        "message": "DefiLlama page returned 403, so no numbers were used in the drafts.",
+        "type": "warning"
+      },
+      "children": []
+    }
+  }
+}
