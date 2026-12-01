@@ -11,3 +11,4 @@ date,skill,model,input_tokens,output_tokens,cache_read,cache_creation
 2026-12-01,base-numbers,claude-sonnet-5-5,12,2058,182255,26424
 2026-12-01,base-x-scanner,claude-sonnet-5-5,8,1644,110516,24937
 2026-12-01,heartbeat,claude-sonnet-5-5,12,2418,199070,30958
+2026-12-01,base-x-scanner,claude-sonnet-5-5,20,4925,340591,30148
