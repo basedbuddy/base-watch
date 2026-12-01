@@ -172,6 +172,7 @@ skills:
 
   # --- Fallback (must be last) ---
   base-x-scanner: { enabled: false, schedule: "0 12 * * *" }
+  base-numbers: { enabled: false, schedule: "0 12 * * *" }
   heartbeat: { enabled: true, schedule: "0 8 * * *", var: "" } # ambient fleet-health check (default) — surfaces anything worth attention. var: empty=ambient check | <area>=ambient focused on that area | brief[:<area>]=priority brief (3 things to focus on, why now, what moved; folds in priority-brief)
 
 # Reactive triggers — event-driven skill dispatch based on cron-state.json conditions.
