@@ -1,1 +1,1 @@
-base-numbers: refreshed 2 drafts in drafts/numbers-2026-12-01.md. Nov 30: TVL $5.00B (+8.6%), txs 10.05M (+28.2%), DAA 315K (+27.4%). Fixed an earlier date mislabel. No cards (pip blocked).
+base-numbers: 2 drafts written in drafts/numbers-2026-12-02.md. Nothing dropped, no cards (PIL missing).

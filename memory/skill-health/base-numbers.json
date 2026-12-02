@@ -1,10 +1,10 @@
 {
   "skill": "base-numbers",
-  "last_analyzed": "2026-12-01T12:53:40Z",
-  "quality_score": 3,
-  "assessment": "Reports a completed refresh of the draft file with specific Nov 30 metrics, a noted date fix, and a disclosed gap (no cards due to pip block), but the final output is only a status line and the draft text and sources are not shown, so the figures can't be checked here.",
+  "last_analyzed": "2026-12-02T13:15:58Z",
+  "quality_score": 2,
+  "assessment": "Reports two drafts written to a file path, but the output contains no draft text, DefiLlama or growthepie figures, or sources, so the base-numbers job cannot be verified from this output.",
   "flags": [],
-  "avg_score": 3,
+  "avg_score": 2.8,
   "history": [
     {
       "date": "2026-12-01",
@@ -28,6 +28,12 @@
       "date": "2026-12-01",
       "score": 3,
       "ts": "2026-12-01T12:53:40Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-02",
+      "score": 2,
+      "ts": "2026-12-02T13:15:58Z",
       "harness": "claude"
     }
   ]

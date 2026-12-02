@@ -1,0 +1,79 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-numbers",
+        "description": "Skill output"
+      },
+      "children": [
+        "heading",
+        "stack",
+        "separator",
+        "status",
+        "alert"
+      ]
+    },
+    "heading": {
+      "type": "Heading",
+      "props": {
+        "text": "base-numbers",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat_drafts",
+        "badge_file"
+      ]
+    },
+    "stat_drafts": {
+      "type": "Stat",
+      "props": {
+        "label": "Drafts written",
+        "value": "2"
+      },
+      "children": []
+    },
+    "badge_file": {
+      "type": "Badge",
+      "props": {
+        "text": "drafts/numbers-2026-12-02.md",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "separator": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "status": {
+      "type": "Text",
+      "props": {
+        "text": "Nothing dropped.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "alert": {
+      "type": "Alert",
+      "props": {
+        "title": "No cards generated",
+        "message": "PIL missing, so no cards were generated.",
+        "type": "warning"
+      },
+      "children": []
+    }
+  }
+}
