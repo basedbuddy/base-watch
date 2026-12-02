@@ -1,0 +1,33 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner",
+        "description": "5 drafts from drafts/2026-12-02.md"
+      },
+      "children": [
+        "notice-missing",
+        "notice-dropped"
+      ]
+    },
+    "notice-missing": {
+      "type": "Alert",
+      "props": {
+        "title": "Source content not available",
+        "message": "The contents of drafts/2026-12-02.md were not included in this request and I have no file-reading tool in this session, so the draft content could not be transcribed. Paste the file contents and all 5 drafts will be converted in full.",
+        "type": "warning"
+      }
+    },
+    "notice-dropped": {
+      "type": "Alert",
+      "props": {
+        "title": "Dropped items",
+        "message": "B20 Wrapped (image only), DAWN vault, Alchemy PAYG.",
+        "type": "info"
+      }
+    }
+  }
+}
