@@ -1,1 +1,1 @@
-base-numbers: 2 drafts written in drafts/numbers-2026-12-02.md. Nothing dropped, no cards (PIL missing).
+2 drafts written in drafts/numbers-2026-12-03.md. Dropped: DEX 24h volume, transactions, stablecoin and TVL week comparisons (not up).
