@@ -1,0 +1,25 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner: drafts 2026-12-03",
+        "description": "5 drafts: Onrail, Ethos, Midas, Sento roundtable, Pixie Chess"
+      },
+      "children": [
+        "alert"
+      ]
+    },
+    "alert": {
+      "type": "Alert",
+      "props": {
+        "type": "warning",
+        "title": "Source content not provided",
+        "message": "The contents of drafts/2026-12-03.md were not included in this request, so no draft content could be transcribed. Please paste the file contents or the base-x-scanner output. Per the request, the jessepollak post-quantum items are excluded."
+      },
+      "children": []
+    }
+  }
+}

@@ -1,1 +1,1 @@
-5 drafts written in drafts/2026-12-02.md. Dropped: B20 Wrapped (image only), DAWN vault, Alchemy PAYG.
+5 drafts written in drafts/2026-12-03.md (Onrail, Ethos, Midas, Sento roundtable, Pixie Chess). Dropped: jessepollak post-quantum items (negative framing).
