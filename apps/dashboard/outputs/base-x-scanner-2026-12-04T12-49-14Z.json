@@ -1,0 +1,61 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner",
+        "description": "Base drafts, 2026-12-04"
+      },
+      "children": [
+        "alert-missing",
+        "sep-1",
+        "stack-meta"
+      ]
+    },
+    "alert-missing": {
+      "type": "Alert",
+      "props": {
+        "title": "Source content not included",
+        "message": "The skill output references 5 Base drafts in drafts/2026-12-04.md, but that file's contents were not provided in this request. No draft content has been transcribed, so this card cannot yet be filled in. Paste the draft contents to generate the full spec.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "stack-meta": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "text-expected",
+        "text-dropped"
+      ]
+    },
+    "text-expected": {
+      "type": "Text",
+      "props": {
+        "text": "Expected: 5 Base drafts from drafts/2026-12-04.md",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "text-dropped": {
+      "type": "Text",
+      "props": {
+        "text": "Dropped per instructions: B20 DEX volume claim (no period); builder tips video.",
+        "variant": "muted"
+      },
+      "children": []
+    }
+  }
+}

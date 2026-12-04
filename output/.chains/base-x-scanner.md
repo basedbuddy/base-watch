@@ -1,1 +1,1 @@
-5 drafts written in drafts/2026-12-03.md (Onrail, Ethos, Midas, Sento roundtable, Pixie Chess). Dropped: jessepollak post-quantum items (negative framing).
+5 Base drafts written in drafts/2026-12-04.md. Dropped: B20 DEX volume claim (no period), builder tips video.
