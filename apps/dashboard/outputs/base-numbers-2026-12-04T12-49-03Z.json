@@ -1,0 +1,42 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-numbers",
+        "description": "Skill output for 2026-12-04"
+      },
+      "children": [
+        "alert",
+        "sep",
+        "missing"
+      ]
+    },
+    "alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Activity post",
+        "message": "Dec 3 txs failed the 50% sanity check.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "missing": {
+      "type": "Text",
+      "props": {
+        "text": "The draft at drafts/numbers-2026-12-04.md was referenced but its contents were not included in this request, so it could not be transcribed. Paste the draft text to generate the complete feed card.",
+        "variant": "muted"
+      },
+      "children": []
+    }
+  }
+}

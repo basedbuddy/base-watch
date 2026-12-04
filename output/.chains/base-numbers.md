@@ -1,1 +1,1 @@
-2 drafts written in drafts/numbers-2026-12-03.md. Dropped: DEX 24h volume, transactions, stablecoin and TVL week comparisons (not up).
+1 draft written in drafts/numbers-2026-12-04.md. Activity post dropped: Dec 3 txs failed the 50% sanity check.
