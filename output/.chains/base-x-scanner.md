@@ -1,1 +1,1 @@
-5 Base drafts written in drafts/2026-12-04.md. Dropped: B20 DEX volume claim (no period), builder tips video.
+5 Base drafts written in drafts/2026-12-05.md. Dropped: Kingfisher client benchmark post (technical, not Base-news), Wallet MCP upgrade (already drafted 12-04).

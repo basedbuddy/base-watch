@@ -1,0 +1,62 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner",
+        "description": "Scanner run for 2026-12-05"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "summary-text",
+        "sep-1",
+        "dropped-alert",
+        "input-warning"
+      ]
+    },
+    "summary-text": {
+      "type": "Text",
+      "props": {
+        "text": "5 Base drafts written to drafts/2026-12-05.md.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "dropped-alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Dropped items",
+        "message": "Kingfisher client benchmark post (technical, not Base-news). Wallet MCP upgrade (already drafted 12-04).",
+        "type": "info"
+      },
+      "children": []
+    },
+    "input-warning": {
+      "type": "Alert",
+      "props": {
+        "title": "Incomplete input",
+        "message": "The skill output contained only a summary. The contents of the 5 drafts were not included, so they cannot be transcribed. Resend the full drafts/2026-12-05.md contents or the raw skill output to produce a complete spec.",
+        "type": "warning"
+      },
+      "children": []
+    }
+  }
+}
