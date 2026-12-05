@@ -1,10 +1,12 @@
 {
   "skill": "base-numbers",
-  "last_analyzed": "2026-12-04T12:49:03Z",
-  "quality_score": 3,
-  "assessment": "Completed the job by writing one draft and correctly dropping the activity post on a failed sanity check, but the summary is thin and the draft content is not shown, so its quality cannot be verified.",
-  "flags": [],
-  "avg_score": 2.71,
+  "last_analyzed": "2026-12-05T12:34:30Z",
+  "quality_score": 2,
+  "assessment": "Reports two drafts written to a file and two dropped metrics with specific percentages, but the final output contains no draft text or sources, so the work product cannot be verified from what is shown.",
+  "flags": [
+    "low_quality"
+  ],
+  "avg_score": 2.63,
   "history": [
     {
       "date": "2026-12-01",
@@ -46,6 +48,12 @@
       "date": "2026-12-04",
       "score": 3,
       "ts": "2026-12-04T12:49:03Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-05",
+      "score": 2,
+      "ts": "2026-12-05T12:34:30Z",
       "harness": "claude"
     }
   ]

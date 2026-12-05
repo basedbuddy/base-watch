@@ -1,1 +1,1 @@
-1 draft written in drafts/numbers-2026-12-04.md. Activity post dropped: Dec 3 txs failed the 50% sanity check.
+2 drafts written in drafts/numbers-2026-12-05.md. Dropped: TVL (-8.0% vs 12-03), DEX 24h change (-9.4%).
