@@ -1,0 +1,25 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-numbers",
+        "description": "2026-12-06"
+      },
+      "children": [
+        "alert"
+      ]
+    },
+    "alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Source not loaded",
+        "message": "The draft file drafts/numbers-2026-12-06.md could not be read, so no skill output was transcribed. Paste the contents of the 2 drafts to regenerate this spec. The request to drop the TVL and day-over-day tx/DAA changes is noted, but it conflicts with the rule to include all content, so please confirm it before those items are removed.",
+        "type": "warning"
+      },
+      "children": []
+    }
+  }
+}

@@ -1,1 +1,1 @@
-2 drafts written in drafts/numbers-2026-12-05.md. Dropped: TVL (-8.0% vs 12-03), DEX 24h change (-9.4%).
+2 drafts written in drafts/numbers-2026-12-06.md. Dropped: TVL and day-over-day tx/DAA changes (down).
