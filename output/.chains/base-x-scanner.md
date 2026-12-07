@@ -1,1 +1,1 @@
-2 drafts written in drafts/2026-12-06.md (thin day, BASEWATCH_THIN). Dropped: Micron DEX volume claim (no period), base article posts (no text), Surplus quote (off-topic).
+3 drafts written in drafts/2026-12-07.md (thin day). Dropped: BN254 security story (negative), Yieldr (already drafted 12-06), Jesse base.org link (no fact).
