@@ -1,1 +1,1 @@
-2 drafts written in drafts/numbers-2026-12-06.md. Dropped: TVL and day-over-day tx/DAA changes (down).
+2 drafts written in drafts/numbers-2026-12-07.md. Dropped for being down or failing the sanity check: TVL, 24h DEX volume, and the day-over-day change for txs and active addresses.
