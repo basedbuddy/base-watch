@@ -1,1 +1,1 @@
-2 drafts written in drafts/numbers-2026-12-07.md. Dropped for being down or failing the sanity check: TVL, 24h DEX volume, and the day-over-day change for txs and active addresses.
+2 drafts written in drafts/numbers-2026-12-08.md. Dropped for being down: stablecoins, transaction change vs previous day (level only).
