@@ -1,1 +1,1 @@
-3 drafts written in drafts/2026-12-07.md (thin day). Dropped: BN254 security story (negative), Yieldr (already drafted 12-06), Jesse base.org link (no fact).
+4 drafts written in drafts/2026-12-08.md. Dropped: weekly tokenized stock volume (no dates), Nansen Stock Drop (source post does not mention Base), Denim video (no concrete fact), BN254 (negative, skipped).
