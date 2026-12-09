@@ -1,0 +1,51 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner",
+        "description": "Draft count: 3 (drafts/2026-12-09.md)"
+      },
+      "children": [
+        "status",
+        "dropped",
+        "sep",
+        "alert"
+      ]
+    },
+    "status": {
+      "type": "Badge",
+      "props": {
+        "text": "BASEWATCH_THIN",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "dropped": {
+      "type": "Text",
+      "props": {
+        "text": "Dropped per skill: items without a concrete fact or period, already drafted, or not about Base.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "sep": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Draft contents not included",
+        "message": "The skill output reports 3 drafts in drafts/2026-12-09.md, but the file contents were not included in this request. No draft text, items, or URLs could be transcribed. Re-run with the contents of drafts/2026-12-09.md included.",
+        "type": "warning"
+      },
+      "children": []
+    }
+  }
+}

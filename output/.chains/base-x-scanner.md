@@ -1,1 +1,1 @@
-4 drafts written in drafts/2026-12-08.md. Dropped: weekly tokenized stock volume (no dates), Nansen Stock Drop (source post does not mention Base), Denim video (no concrete fact), BN254 (negative, skipped).
+3 drafts written in drafts/2026-12-09.md. Dropped: items without a concrete fact or period, already drafted, or not about Base. BASEWATCH_THIN.
