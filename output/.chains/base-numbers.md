@@ -1,1 +1,1 @@
-2 drafts written in drafts/numbers-2026-12-08.md. Dropped for being down: stablecoins, transaction change vs previous day (level only).
+2 drafts written in drafts/numbers-2026-12-09.md. Dropped for being down: DEX 24h volume, stablecoins.
