@@ -1,1 +1,1 @@
-3 drafts written in drafts/2026-12-09.md. Dropped: items without a concrete fact or period, already drafted, or not about Base. BASEWATCH_THIN.
+5 Base drafts written in drafts/2026-12-10.md. Dropped: x402 $50M (no confirmed source), Base HQ image tour, TownSquare AUM claim, Venice and Aave (already drafted).

@@ -1,0 +1,102 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner",
+        "description": "Skill output for 2026-12-10"
+      },
+      "children": [
+        "stat-drafts",
+        "text-location",
+        "sep-1",
+        "heading-dropped",
+        "table-dropped",
+        "sep-2",
+        "alert-missing"
+      ]
+    },
+    "stat-drafts": {
+      "type": "Stat",
+      "props": {
+        "label": "Base drafts written",
+        "value": "5",
+        "trend": "neutral"
+      },
+      "children": []
+    },
+    "text-location": {
+      "type": "Text",
+      "props": {
+        "text": "Drafts written to drafts/2026-12-10.md",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "heading-dropped": {
+      "type": "Heading",
+      "props": {
+        "text": "Dropped items",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "table-dropped": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Item",
+          "Reason"
+        ],
+        "rows": [
+          [
+            "x402 $50M",
+            "No confirmed source"
+          ],
+          [
+            "Base HQ image tour",
+            "Dropped (no reason stated)"
+          ],
+          [
+            "TownSquare AUM claim",
+            "Dropped (no reason stated)"
+          ],
+          [
+            "Venice",
+            "Already drafted"
+          ],
+          [
+            "Aave",
+            "Already drafted"
+          ]
+        ]
+      },
+      "children": []
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "alert-missing": {
+      "type": "Alert",
+      "props": {
+        "title": "Draft contents not included",
+        "message": "The input gives the draft count, file location, and dropped items only. The text of the 5 drafts was not provided, so it is not represented in this spec.",
+        "type": "info"
+      },
+      "children": []
+    }
+  }
+}
