@@ -45,15 +45,15 @@
     "last_dispatch": "2026-12-10T12:39:21Z"
   },
   "base-numbers": {
-    "last_status": "dispatched",
-    "last_success": "2026-12-09T12:44:48Z",
-    "total_runs": 12,
-    "total_successes": 12,
+    "last_status": "success",
+    "last_success": "2026-12-10T12:40:34Z",
+    "total_runs": 13,
+    "total_successes": 13,
     "total_failures": 0,
     "consecutive_failures": 0,
     "success_rate": 1,
     "last_error": null,
-    "last_quality_score": 3,
+    "last_quality_score": 2,
     "last_dispatch": "2026-12-10T12:39:21Z"
   }
 }
