@@ -1,10 +1,10 @@
 {
   "skill": "base-numbers",
-  "last_analyzed": "2026-12-09T12:44:38Z",
-  "quality_score": 3,
-  "assessment": "Completed the job: 2 drafts were written to the named file and the two failed sources were reported. The draft contents are not shown, so their figures could not be checked.",
+  "last_analyzed": "2026-12-10T12:40:25Z",
+  "quality_score": 2,
+  "assessment": "Reports two drafts written to a file and names three dropped metrics, but shows no draft content or figures, so the output can't be verified against sources; the status line alone is not a substantive result.",
   "flags": [],
-  "avg_score": 2.75,
+  "avg_score": 2.69,
   "history": [
     {
       "date": "2026-12-01",
@@ -76,6 +76,12 @@
       "date": "2026-12-09",
       "score": 3,
       "ts": "2026-12-09T12:44:38Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-10",
+      "score": 2,
+      "ts": "2026-12-10T12:40:25Z",
       "harness": "claude"
     }
   ]

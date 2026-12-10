@@ -1,0 +1,42 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-numbers",
+        "description": "Skill output for 2026-12-10"
+      },
+      "children": [
+        "alert",
+        "sep",
+        "dropped"
+      ]
+    },
+    "alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Source content unavailable",
+        "message": "The two drafts in drafts/numbers-2026-12-10.md could not be read, so their content is not included in this spec. Re-run the conversion with the file contents provided.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "dropped": {
+      "type": "Text",
+      "props": {
+        "text": "Dropped for being down: TVL, stablecoins, active addresses.",
+        "variant": "muted"
+      },
+      "children": []
+    }
+  }
+}

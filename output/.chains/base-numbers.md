@@ -1,1 +1,1 @@
-2 drafts written in drafts/numbers-2026-12-09.md. Dropped for being down: DEX 24h volume, stablecoins.
+2 drafts written in drafts/numbers-2026-12-10.md. Dropped for being down: TVL, stablecoins, active addresses.
