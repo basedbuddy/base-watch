@@ -1,0 +1,142 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner",
+        "description": "Skill run summary for 2026-12-11"
+      },
+      "children": [
+        "main"
+      ]
+    },
+    "main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "drafts_stat",
+        "feeds_stat",
+        "draft_location",
+        "missing_content_alert",
+        "sep1",
+        "dropped_heading",
+        "dropped_table",
+        "sep2",
+        "failed_heading",
+        "failed_row"
+      ]
+    },
+    "drafts_stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Drafts written",
+        "value": "5"
+      }
+    },
+    "feeds_stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Feeds failed",
+        "value": "2"
+      }
+    },
+    "draft_location": {
+      "type": "Text",
+      "props": {
+        "text": "Draft file: drafts/2026-12-11.md",
+        "variant": "caption"
+      }
+    },
+    "missing_content_alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Draft content not included",
+        "message": "The skill output reports 5 Base drafts written to drafts/2026-12-11.md, but the draft text was not part of this input. No draft content could be transcribed. Provide the file contents to generate the full draft entries.",
+        "type": "warning"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "dropped_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Dropped items",
+        "level": "h3"
+      }
+    },
+    "dropped_table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Item",
+          "Reason"
+        ],
+        "rows": [
+          [
+            "Wayfinder",
+            "Reason not stated"
+          ],
+          [
+            "Gifted Stock",
+            "Reason not stated"
+          ],
+          [
+            "Forecast items",
+            "No concrete Base fact"
+          ],
+          [
+            "Base HQ tour",
+            "Images only"
+          ]
+        ]
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "failed_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Failed feeds",
+        "level": "h3"
+      }
+    },
+    "failed_row": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge_base",
+        "badge_baseposting"
+      ]
+    },
+    "badge_base": {
+      "type": "Badge",
+      "props": {
+        "text": "base",
+        "variant": "destructive"
+      }
+    },
+    "badge_baseposting": {
+      "type": "Badge",
+      "props": {
+        "text": "baseposting",
+        "variant": "destructive"
+      }
+    }
+  }
+}

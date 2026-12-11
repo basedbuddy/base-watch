@@ -1,1 +1,1 @@
-5 Base drafts written in drafts/2026-12-10.md. Dropped: x402 $50M (no confirmed source), Base HQ image tour, TownSquare AUM claim, Venice and Aave (already drafted).
+5 Base drafts written in drafts/2026-12-11.md. Dropped: Wayfinder, Gifted Stock, Forecast items (no concrete Base fact), Base HQ tour (images only). Feeds failed: base, baseposting.

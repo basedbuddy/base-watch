@@ -1,8 +1,8 @@
 {
   "skill": "base-x-scanner",
-  "last_analyzed": "2026-12-10T12:41:18Z",
+  "last_analyzed": "2026-12-11T13:02:28Z",
   "quality_score": 3,
-  "assessment": "Completed the scan and reports 5 drafts with transparent drop reasons (unsourced x402 claim, image tour, AUM claim, duplicates), but the draft content is not shown, so quality and the file's claims can't be verified from this output.",
+  "assessment": "Completed the scan and reported 5 drafts with explicit drop reasons and failed feeds, but the draft content is not shown, so the post quality and factual claims cannot be verified from this output.",
   "flags": [],
   "avg_score": 2.88,
   "history": [
@@ -100,6 +100,12 @@
       "date": "2026-12-10",
       "score": 3,
       "ts": "2026-12-10T12:41:18Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-11",
+      "score": 3,
+      "ts": "2026-12-11T13:02:28Z",
       "harness": "claude"
     }
   ]
