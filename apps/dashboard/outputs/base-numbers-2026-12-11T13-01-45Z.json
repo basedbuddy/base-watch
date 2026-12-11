@@ -1,0 +1,70 @@
+{
+  "root": "card_main",
+  "state": {},
+  "elements": {
+    "card_main": {
+      "type": "Card",
+      "props": {
+        "title": "base-numbers",
+        "description": "Draft numbers feed, 2026-12-11"
+      },
+      "children": [
+        "alert_missing",
+        "sep_1",
+        "dropped_text",
+        "dropped_stack"
+      ]
+    },
+    "alert_missing": {
+      "type": "Alert",
+      "props": {
+        "title": "Source content not included",
+        "message": "The draft file drafts/numbers-2026-12-11.md was referenced, but its contents were not provided with this request. The 2 drafts could not be transcribed. Please provide the file contents to generate the full spec.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep_1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "dropped_text": {
+      "type": "Text",
+      "props": {
+        "text": "Dropped for being down:",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "dropped_stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge_dex_volume",
+        "badge_transactions"
+      ]
+    },
+    "badge_dex_volume": {
+      "type": "Badge",
+      "props": {
+        "text": "24h DEX volume",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "badge_transactions": {
+      "type": "Badge",
+      "props": {
+        "text": "Transactions",
+        "variant": "outline"
+      },
+      "children": []
+    }
+  }
+}
