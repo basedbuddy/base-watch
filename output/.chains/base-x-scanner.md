@@ -1,1 +1,1 @@
-5 Base drafts written in drafts/2026-12-11.md. Dropped: Wayfinder, Gifted Stock, Forecast items (no concrete Base fact), Base HQ tour (images only). Feeds failed: base, baseposting.
+5 Base drafts written: drafts/2026-12-12.md. Dropped: tokenized stocks supply (video only), Maestro One (older than 36h), thin devfun/XMAQUINA captions.

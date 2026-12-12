@@ -1,0 +1,85 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner",
+        "description": "Skill output for 2026-12-12"
+      },
+      "children": [
+        "stack"
+      ]
+    },
+    "stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "stat_drafts",
+        "draft_path",
+        "sep",
+        "dropped_heading",
+        "dropped_table"
+      ]
+    },
+    "stat_drafts": {
+      "type": "Stat",
+      "props": {
+        "label": "Base drafts written",
+        "value": "5"
+      },
+      "children": []
+    },
+    "draft_path": {
+      "type": "Text",
+      "props": {
+        "text": "Draft file: drafts/2026-12-12.md",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "sep": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "dropped_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Dropped",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "dropped_table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Item",
+          "Reason"
+        ],
+        "rows": [
+          [
+            "Tokenized stocks supply",
+            "Video only"
+          ],
+          [
+            "Maestro One",
+            "Older than 36h"
+          ],
+          [
+            "devfun/XMAQUINA captions",
+            "Thin captions"
+          ]
+        ]
+      },
+      "children": []
+    }
+  }
+}
