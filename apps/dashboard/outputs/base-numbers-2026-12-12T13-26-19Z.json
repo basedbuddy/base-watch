@@ -1,0 +1,106 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "base-numbers",
+        "description": "Skill output for 2026-12-12"
+      },
+      "children": [
+        "drafts-text",
+        "sep-1",
+        "dropped-heading",
+        "dropped-alert",
+        "dropped-badges",
+        "sep-2",
+        "missing-alert"
+      ]
+    },
+    "drafts-text": {
+      "type": "Text",
+      "props": {
+        "text": "2 base-numbers drafts written to drafts/numbers-2026-12-12.md",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "dropped-heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Dropped metrics",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "dropped-alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Dropped for being down",
+        "message": "TVL, DEX 24h, transactions",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "dropped-badges": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-tvl",
+        "badge-dex",
+        "badge-tx"
+      ]
+    },
+    "badge-tvl": {
+      "type": "Badge",
+      "props": {
+        "text": "TVL",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "badge-dex": {
+      "type": "Badge",
+      "props": {
+        "text": "DEX 24h",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "badge-tx": {
+      "type": "Badge",
+      "props": {
+        "text": "transactions",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "missing-alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Draft content not included",
+        "message": "The input references the drafts file but does not contain its text. Only the file path and dropped-metric list were available, so the draft contents are not transcribed here.",
+        "type": "info"
+      },
+      "children": []
+    }
+  }
+}

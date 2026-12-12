@@ -1,10 +1,12 @@
 {
   "skill": "base-numbers",
-  "last_analyzed": "2026-12-11T13:01:45Z",
-  "quality_score": 3,
-  "assessment": "Reports completion with a dated draft file and transparently discloses two dropped metrics, but the summary alone gives no draft content to verify its figures.",
-  "flags": [],
-  "avg_score": 2.71,
+  "last_analyzed": "2026-12-12T13:26:19Z",
+  "quality_score": 2,
+  "assessment": "Reports two drafts written to drafts/numbers-2026-12-12.md and honestly notes three dropped metrics, but the output includes no draft content or figures, so the draft quality and numbers cannot be verified from it.",
+  "flags": [
+    "low_quality"
+  ],
+  "avg_score": 2.67,
   "history": [
     {
       "date": "2026-12-01",
@@ -88,6 +90,12 @@
       "date": "2026-12-11",
       "score": 3,
       "ts": "2026-12-11T13:01:45Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-12",
+      "score": 2,
+      "ts": "2026-12-12T13:26:19Z",
       "harness": "claude"
     }
   ]

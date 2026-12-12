@@ -1,1 +1,1 @@
-2 drafts written in drafts/numbers-2026-12-11.md. Dropped for being down: 24h DEX volume, transactions.
+2 base-numbers drafts written in drafts/numbers-2026-12-12.md. Dropped for being down: TVL, DEX 24h, transactions.
