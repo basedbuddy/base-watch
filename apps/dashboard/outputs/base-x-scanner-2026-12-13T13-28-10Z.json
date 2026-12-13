@@ -1,0 +1,108 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner",
+        "description": "Scan status for 2026-12-13"
+      },
+      "children": [
+        "alert-thin",
+        "sep-1",
+        "stack-stats",
+        "sep-2",
+        "stack-details"
+      ]
+    },
+    "alert-thin": {
+      "type": "Alert",
+      "props": {
+        "title": "BASEWATCH_THIN",
+        "message": "All 4 X feeds failed and no news was found within the last 36 hours.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "stack-stats": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "md"
+      },
+      "children": [
+        "stat-drafts",
+        "stat-feeds"
+      ]
+    },
+    "stat-drafts": {
+      "type": "Stat",
+      "props": {
+        "label": "Drafts written",
+        "value": "1"
+      },
+      "children": []
+    },
+    "stat-feeds": {
+      "type": "Stat",
+      "props": {
+        "label": "X feeds failed",
+        "value": "4 of 4",
+        "delta": "100% failure",
+        "trend": "down"
+      },
+      "children": []
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "stack-details": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "sm"
+      },
+      "children": [
+        "badge-status",
+        "text-draft",
+        "text-note"
+      ]
+    },
+    "badge-status": {
+      "type": "Badge",
+      "props": {
+        "text": "BASEWATCH_THIN",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "text-draft": {
+      "type": "Text",
+      "props": {
+        "text": "Draft file: drafts/2026-12-13.md",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "text-note": {
+      "type": "Text",
+      "props": {
+        "text": "The draft body and any news items were not included in the skill output, so only the draft path and status are represented here.",
+        "variant": "muted"
+      },
+      "children": []
+    }
+  }
+}

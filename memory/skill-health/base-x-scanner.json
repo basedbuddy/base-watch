@@ -1,10 +1,12 @@
 {
   "skill": "base-x-scanner",
-  "last_analyzed": "2026-12-12T13:26:14Z",
-  "quality_score": 3,
-  "assessment": "Completed the scan job with a clear result: 5 drafts reported at a named file path, with specific drop reasons. It is terse and the drafts themselves are not shown, so their content cannot be verified from this output.",
-  "flags": [],
-  "avg_score": 2.89,
+  "last_analyzed": "2026-12-13T13:28:10Z",
+  "quality_score": 2,
+  "assessment": "Ran and wrote a draft, but all four X feeds failed and the output reports no news within 36h, so the scan delivered little verifiable substance and the thin draft cannot be checked against sources.",
+  "flags": [
+    "low_quality"
+  ],
+  "avg_score": 2.84,
   "history": [
     {
       "date": "2026-11-30",
@@ -112,6 +114,12 @@
       "date": "2026-12-12",
       "score": 3,
       "ts": "2026-12-12T13:26:14Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-13",
+      "score": 2,
+      "ts": "2026-12-13T13:28:10Z",
       "harness": "claude"
     }
   ]
