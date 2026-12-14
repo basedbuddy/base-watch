@@ -1,1 +1,1 @@
-1 draft written in drafts/2026-12-13.md. BASEWATCH_THIN: all 4 X feeds failed and no news found within 36h.
+3 drafts written in drafts/2026-12-14.md. BASEWATCH_THIN: 3 of 4 feeds failed (buildonbase, baseposting, jessepollak).

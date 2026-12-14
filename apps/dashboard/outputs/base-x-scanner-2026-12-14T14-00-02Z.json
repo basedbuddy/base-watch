@@ -1,0 +1,70 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner",
+        "description": "Skill output for 2026-12-14"
+      },
+      "children": [
+        "status",
+        "alert",
+        "sep",
+        "drafts_note"
+      ]
+    },
+    "status": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge_drafts",
+        "badge_thin"
+      ]
+    },
+    "badge_drafts": {
+      "type": "Badge",
+      "props": {
+        "text": "3 drafts",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "badge_thin": {
+      "type": "Badge",
+      "props": {
+        "text": "BASEWATCH_THIN",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "alert": {
+      "type": "Alert",
+      "props": {
+        "title": "BASEWATCH_THIN",
+        "message": "3 of 4 feeds failed: buildonbase, baseposting, jessepollak.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "drafts_note": {
+      "type": "Text",
+      "props": {
+        "text": "3 drafts were written to drafts/2026-12-14.md. The draft contents were not included in the input, so they are not transcribed here. Provide the file contents to render them.",
+        "variant": "muted"
+      },
+      "children": []
+    }
+  }
+}
