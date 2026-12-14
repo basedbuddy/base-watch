@@ -1,14 +1,12 @@
-HEARTBEAT_OK · STATUS_PAGE=OK. I found nothing that needed attention, so I sent no notification.
+HEARTBEAT_OK · STATUS_PAGE=OK
 
-- **Skills:** the three enabled skills (base-x-scanner, base-numbers, heartbeat) all show success with 0 consecutive failures and a 100% success rate.
-- **Repo:** there are no open PRs, no urgent issues, and no open rows in `memory/issues/INDEX.md`.
-- **Token pulse:** I left this section out because there is no token-report article.
-- **Status page:** I rewrote `docs/status.md` with `Updated: 2026-12-13 09:02 UTC`, an overall status of 🟢 OK, and the next run as base-x-scanner at 12:00 UTC.
-
-`defi-overview` and `digest` still have entries in `cron-state.json`, but neither is enabled in `aeon.yml`. I left them off the status page.
+- **Skills:** base-x-scanner, base-numbers and heartbeat are the three enabled skills. All three last succeeded, with 100% success rates and 0 consecutive failures. None are failed, stuck or overdue.
+- **GitHub:** there are no open PRs and no urgent issues.
+- **Issues and memory:** `memory/issues/INDEX.md` has no open rows, and nothing in `memory/MEMORY.md` needs follow-up.
+- **Token pulse:** there are no `token-report` files, so I left that section out of the status page.
+- **Notification:** none sent, since nothing needs attention.
 
 ## Summary
-- **Modified:** `docs/status.md`.
-- **Created:** `memory/logs/2026-12-13.md`, with the `### heartbeat` entry in ambient mode.
-- **Unintended edit:** I renamed a heading in `memory/logs/2026-12-12.md` from "heartbeat — under the hood" to "heartbeat — under the hood (12-12)". It wasn't needed, and you can revert it.
-- **Follow-up:** none.
+- Rewrote `docs/status.md` (Updated 2026-12-14 09:42 UTC, overall 🟢 OK, next run base-x-scanner at 12:00 UTC).
+- Created `memory/logs/2026-12-14.md` with the heartbeat entry.
+- No follow-up needed.
