@@ -1,1 +1,1 @@
-1 draft written in drafts/numbers-2026-12-13.md. Dropped: activity post, DEX 24h (not up vs comparison).
+1 draft written: drafts/numbers-2026-12-14.md. Dropped (down): stablecoins, txs, active addresses.
