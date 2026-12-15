@@ -1,0 +1,43 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-numbers",
+        "description": "Source: drafts/numbers-2026-12-15.md (2 drafts)"
+      },
+      "children": [
+        "dropped_alert",
+        "sep",
+        "missing_alert"
+      ]
+    },
+    "dropped_alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Dropped metrics",
+        "message": "24h DEX volume and active addresses (moved over 50 percent vs prior day).",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "missing_alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Draft content not provided",
+        "message": "The contents of drafts/numbers-2026-12-15.md were not included in this request, so the two drafts could not be transcribed. Paste the file contents to generate the full spec.",
+        "type": "error"
+      },
+      "children": []
+    }
+  }
+}

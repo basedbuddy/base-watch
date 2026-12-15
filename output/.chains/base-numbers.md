@@ -1,1 +1,1 @@
-1 draft written: drafts/numbers-2026-12-14.md. Dropped (down): stablecoins, txs, active addresses.
+2 drafts written in drafts/numbers-2026-12-15.md. Dropped: 24h DEX volume and active addresses (moved over 50 percent vs prior day).
