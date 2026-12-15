@@ -1,0 +1,78 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner",
+        "description": "2026-12-15"
+      },
+      "children": [
+        "alert_feeds",
+        "badge_thin",
+        "status_heading",
+        "status_text",
+        "sep",
+        "draft_heading",
+        "draft_text"
+      ]
+    },
+    "alert_feeds": {
+      "type": "Alert",
+      "props": {
+        "title": "X feeds failed",
+        "message": "All 4 X feeds failed.",
+        "type": "error"
+      },
+      "children": []
+    },
+    "badge_thin": {
+      "type": "Badge",
+      "props": {
+        "text": "BASEWATCH_THIN",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "status_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Status",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "status_text": {
+      "type": "Text",
+      "props": {
+        "text": "No fresh news found.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "draft_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Draft",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "draft_text": {
+      "type": "Text",
+      "props": {
+        "text": "1 draft written to drafts/2026-12-15.md. The draft contents were not included in the skill output, so they are not reproduced here.",
+        "variant": "muted"
+      },
+      "children": []
+    }
+  }
+}
