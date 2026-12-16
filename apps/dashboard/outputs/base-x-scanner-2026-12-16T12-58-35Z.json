@@ -1,0 +1,79 @@
+{
+  "root": "card-root",
+  "state": {},
+  "elements": {
+    "card-root": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner",
+        "description": "Skill run for 2026-12-16"
+      },
+      "children": [
+        "status-alert",
+        "status-badge",
+        "feed-stat",
+        "sep-1",
+        "news-text",
+        "sep-2",
+        "draft-text"
+      ]
+    },
+    "status-alert": {
+      "type": "Alert",
+      "props": {
+        "title": "BASEWATCH_THIN",
+        "message": "All 4 X feeds failed. No fresh news found in search.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "status-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "BASEWATCH_THIN",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "feed-stat": {
+      "type": "Stat",
+      "props": {
+        "label": "X feeds succeeded",
+        "value": "0 / 4",
+        "delta": "all 4 failed",
+        "trend": "down"
+      },
+      "children": []
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "news-text": {
+      "type": "Text",
+      "props": {
+        "text": "Fresh news: none found in search.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "draft-text": {
+      "type": "Text",
+      "props": {
+        "text": "Draft reference: drafts/2026-12-16.md. The draft's contents were not included with this request, so they could not be transcribed. Re-run the converter with the draft text to populate the full feed.",
+        "variant": "caption"
+      },
+      "children": []
+    }
+  }
+}
