@@ -1,1 +1,1 @@
-2 drafts written in drafts/numbers-2026-12-15.md. Dropped: 24h DEX volume and active addresses (moved over 50 percent vs prior day).
+2 base-numbers drafts written in drafts/numbers-2026-12-16.md. Dropped: DAA (+291% day over day, over the 50% sanity limit); TVL and stablecoin changes (down, shown as plain levels).

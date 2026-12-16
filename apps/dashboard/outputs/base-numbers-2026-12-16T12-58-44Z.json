@@ -1,0 +1,72 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "base-numbers",
+        "description": "2 drafts written to drafts/numbers-2026-12-16.md"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "alert-source",
+        "alert-daa",
+        "alert-tvl",
+        "sep-1",
+        "text-note"
+      ]
+    },
+    "alert-source": {
+      "type": "Alert",
+      "props": {
+        "title": "Output",
+        "message": "2 base-numbers drafts written to drafts/numbers-2026-12-16.md.",
+        "type": "info"
+      },
+      "children": []
+    },
+    "alert-daa": {
+      "type": "Alert",
+      "props": {
+        "title": "Dropped: DAA",
+        "message": "+291% day over day. Exceeds the 50% sanity limit, so it was excluded.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "alert-tvl": {
+      "type": "Alert",
+      "props": {
+        "title": "Dropped: TVL and stablecoin changes",
+        "message": "Both changes were down. Shown as plain levels; change figures omitted.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "text-note": {
+      "type": "Text",
+      "props": {
+        "text": "The draft contents were not included in the skill output, so the two drafts could not be transcribed here. See drafts/numbers-2026-12-16.md for the full text.",
+        "variant": "muted"
+      },
+      "children": []
+    }
+  }
+}
