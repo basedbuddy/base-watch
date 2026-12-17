@@ -1,0 +1,83 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-numbers",
+        "description": "2 drafts written to drafts/numbers-2026-12-17.md"
+      },
+      "children": [
+        "drafts_text",
+        "sep_1",
+        "dropped_heading",
+        "dropped_table",
+        "sep_2",
+        "missing_alert"
+      ]
+    },
+    "drafts_text": {
+      "type": "Text",
+      "props": {
+        "text": "2 base-numbers drafts written to drafts/numbers-2026-12-17.md.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep_1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "dropped_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Dropped",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "dropped_table": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Metric",
+          "Status",
+          "Reason"
+        ],
+        "rows": [
+          [
+            "TVL",
+            "Dropped",
+            "Down vs 12-15"
+          ],
+          [
+            "DAA",
+            "Dropped",
+            "Sanity check fails vs same weekday"
+          ]
+        ]
+      },
+      "children": []
+    },
+    "sep_2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "missing_alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Draft contents not included",
+        "message": "The skill output gave the draft count, file path, and dropped metrics, but not the text of the 2 drafts. Their content cannot be transcribed until it is provided.",
+        "type": "warning"
+      },
+      "children": []
+    }
+  }
+}

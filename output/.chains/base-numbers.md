@@ -1,1 +1,1 @@
-2 base-numbers drafts written in drafts/numbers-2026-12-16.md. Dropped: DAA (+291% day over day, over the 50% sanity limit); TVL and stablecoin changes (down, shown as plain levels).
+2 base-numbers drafts written in drafts/numbers-2026-12-17.md. Dropped: TVL (down vs 12-15), DAA (sanity check fails vs same weekday).
