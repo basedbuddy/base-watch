@@ -1,0 +1,94 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner",
+        "description": "Skill run output"
+      },
+      "children": [
+        "heading-main",
+        "sep-1",
+        "draft-text",
+        "badge-thin",
+        "sep-2",
+        "feeds-alert",
+        "news-text",
+        "sep-3",
+        "dropped-text"
+      ]
+    },
+    "heading-main": {
+      "type": "Heading",
+      "props": {
+        "text": "base-x-scanner",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "draft-text": {
+      "type": "Text",
+      "props": {
+        "text": "1 draft written in drafts/2026-12-17.md",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "badge-thin": {
+      "type": "Badge",
+      "props": {
+        "text": "BASEWATCH_THIN",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "feeds-alert": {
+      "type": "Alert",
+      "props": {
+        "title": "All X feeds failed",
+        "message": "All 4 X feeds failed.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "news-text": {
+      "type": "Text",
+      "props": {
+        "text": "No fresh news in 36h.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "sep-3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "dropped-text": {
+      "type": "Text",
+      "props": {
+        "text": "Nothing dropped.",
+        "variant": "caption"
+      },
+      "children": []
+    }
+  }
+}
