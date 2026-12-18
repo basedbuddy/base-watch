@@ -1,0 +1,51 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner",
+        "description": "Scan date: 2026-12-18"
+      },
+      "children": [
+        "alert",
+        "sep",
+        "meta",
+        "note"
+      ]
+    },
+    "alert": {
+      "type": "Alert",
+      "props": {
+        "title": "BASEWATCH_THIN",
+        "message": "All 4 X feeds failed. Nothing was dropped.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "meta": {
+      "type": "Badge",
+      "props": {
+        "text": "2 drafts",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "note": {
+      "type": "Text",
+      "props": {
+        "text": "Source: drafts/2026-12-18.md. The draft contents were not available to this converter, so no draft content is included in this spec. Re-run the conversion with the file contents to populate the feed.",
+        "variant": "muted"
+      },
+      "children": []
+    }
+  }
+}
