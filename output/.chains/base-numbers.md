@@ -1,1 +1,1 @@
-2 drafts written in drafts/numbers-2026-12-18.md. Dropped: DAA (sanity >50%), tx comparison (plain level only).
+2 drafts written in drafts/numbers-2026-12-19.md. Dropped: DEX 24h (down), DAA (sanity >50%).

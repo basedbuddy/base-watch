@@ -1,0 +1,44 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-numbers",
+        "description": "Drafts from drafts/numbers-2026-12-19.md"
+      },
+      "children": [
+        "alert_source",
+        "alert_omit",
+        "text_next"
+      ]
+    },
+    "alert_source": {
+      "type": "Alert",
+      "props": {
+        "title": "Source not available",
+        "message": "I could not read drafts/numbers-2026-12-19.md in this session, so no skill output has been transcribed. This spec contains no data from the drafts.",
+        "type": "error"
+      },
+      "children": []
+    },
+    "alert_omit": {
+      "type": "Alert",
+      "props": {
+        "title": "Requested omissions not applied",
+        "message": "The request to drop DEX 24h (down) and DAA (sanity >50%) conflicts with the requirement to transcribe all content. Any matching items in the source will be kept and marked for review.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "text_next": {
+      "type": "Text",
+      "props": {
+        "text": "To generate the full spec, provide the contents of drafts/numbers-2026-12-19.md or paste the two drafts directly.",
+        "variant": "caption"
+      },
+      "children": []
+    }
+  }
+}
