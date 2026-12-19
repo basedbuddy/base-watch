@@ -1,0 +1,97 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner",
+        "description": "Scan run for 2026-12-19"
+      },
+      "children": [
+        "status-badge",
+        "alert-thin",
+        "sep-1",
+        "stat-drafts",
+        "stat-feeds",
+        "text-news",
+        "text-draft-path",
+        "sep-2",
+        "text-draft-note"
+      ]
+    },
+    "status-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "BASEWATCH_THIN",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "alert-thin": {
+      "type": "Alert",
+      "props": {
+        "title": "Thin coverage",
+        "message": "All 4 X feeds failed and no news within 36h was found.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "stat-drafts": {
+      "type": "Stat",
+      "props": {
+        "label": "Drafts written",
+        "value": "1"
+      },
+      "children": []
+    },
+    "stat-feeds": {
+      "type": "Stat",
+      "props": {
+        "label": "X feeds failed",
+        "value": "4 of 4",
+        "delta": "all failed",
+        "trend": "down"
+      },
+      "children": []
+    },
+    "text-news": {
+      "type": "Text",
+      "props": {
+        "text": "News within 36h: none found.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "text-draft-path": {
+      "type": "Text",
+      "props": {
+        "text": "Draft location: drafts/2026-12-19.md",
+        "variant": "caption"
+      },
+      "children": []
+    },
+    "sep-2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "text-draft-note": {
+      "type": "Text",
+      "props": {
+        "text": "Note: the draft's contents were not included in the skill output provided, so they are not transcribed here.",
+        "variant": "muted"
+      },
+      "children": []
+    }
+  }
+}

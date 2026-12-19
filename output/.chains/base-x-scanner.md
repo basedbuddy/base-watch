@@ -1,1 +1,1 @@
-2 drafts written in drafts/2026-12-18.md. BASEWATCH_THIN: all 4 X feeds failed, nothing dropped.
+1 draft written in drafts/2026-12-19.md. All 4 X feeds failed and no news within 36h found (BASEWATCH_THIN).
