@@ -1,0 +1,86 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner"
+      },
+      "children": [
+        "alert_feeds",
+        "alert_news",
+        "sep_1",
+        "stat_drafts",
+        "stat_feeds",
+        "text_draft",
+        "sep_2",
+        "badge_status"
+      ]
+    },
+    "alert_feeds": {
+      "type": "Alert",
+      "props": {
+        "title": "X feeds failed",
+        "message": "All 4 X feeds failed.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "alert_news": {
+      "type": "Alert",
+      "props": {
+        "title": "No news",
+        "message": "No news within 36h.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep_1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "stat_drafts": {
+      "type": "Stat",
+      "props": {
+        "label": "Drafts written",
+        "value": "1"
+      },
+      "children": []
+    },
+    "stat_feeds": {
+      "type": "Stat",
+      "props": {
+        "label": "X feeds failed",
+        "value": "4 of 4"
+      },
+      "children": []
+    },
+    "text_draft": {
+      "type": "Text",
+      "props": {
+        "text": "Draft: drafts/2026-12-20.md (community post only)",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep_2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "badge_status": {
+      "type": "Badge",
+      "props": {
+        "text": "BASEWATCH_THIN",
+        "variant": "secondary"
+      },
+      "children": []
+    }
+  }
+}

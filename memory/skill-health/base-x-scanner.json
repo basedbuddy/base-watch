@@ -1,12 +1,10 @@
 {
   "skill": "base-x-scanner",
-  "last_analyzed": "2026-12-19T12:08:45Z",
-  "quality_score": 2,
-  "assessment": "Honestly reports a degraded run (all 4 X feeds failed, no news in 36h) and writes a draft, but the scan delivered no verifiable findings and the draft content is not shown.",
-  "flags": [
-    "low_quality"
-  ],
-  "avg_score": 2.76,
+  "last_analyzed": "2026-12-20T12:11:45Z",
+  "quality_score": 3,
+  "assessment": "Completed the scan-and-draft job as far as possible: one community draft was written, and the thin result (all 4 X feeds failed, no news within 36h) is reported honestly without invented specifics.",
+  "flags": [],
+  "avg_score": 2.77,
   "history": [
     {
       "date": "2026-11-30",
@@ -156,6 +154,12 @@
       "date": "2026-12-19",
       "score": 2,
       "ts": "2026-12-19T12:08:45Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-20",
+      "score": 3,
+      "ts": "2026-12-20T12:11:45Z",
       "harness": "claude"
     }
   ]
