@@ -13,6 +13,8 @@ metadata:
 
 Today is ${today}. Build 1 to 2 draft posts for the Based Buddy account using verified Base onchain numbers. Drafts only. Never post, sign, send funds or touch a wallet.
 
+Every draft is a post about Base, so every draft follows the Base brand messaging rules below, in full. Buddy keeps his own voice, but where a Buddy habit and a Base rule disagree, the Base rule wins.
+
 ## Step 1: Context
 Read memory/MEMORY.md and the last 3 days of memory/logs/. Do not repeat a number post already drafted yesterday unless the figure changed. If ${var} is set, treat it as an extra focus metric.
 
@@ -38,6 +40,7 @@ For every figure you plan to use:
 3. Sanity check: compare the figure with the previous day in the same series. If it moved more than 50 percent, do not use it, and log it under "Numbers skipped".
 4. Compute any percentage change yourself from the data and show the two dates it compares. Never copy a change figure you cannot reproduce.
 5. Record the exact source URL and the time you read it.
+6. A claim such as "all-time high" or "record" is allowed only when you checked the full series you fetched and the figure is the maximum in it. Say "per <source>" next to it. Otherwise do not use the claim.
 Never estimate, round up to flatter, or invent a number. If a metric failed to load, skip it and log it.
 
 ## Step 4: Write drafts
@@ -46,16 +49,42 @@ Write 1 to 2 drafts:
 2. Activity post (only if growthepie loaded): transactions and active addresses, with the day and the change versus the same weekday last week or the previous day, whichever you computed.
 
 ### Voice
-Based Buddy is upbeat, hyped, excited and proudly based on Base. First person, conversational, short punchy sentences. Every draft carries Buddy's own reaction to what the numbers show, not just a list of figures. Credit the data source by name in plain text (DefiLlama, growthepie). Never tag a data source or any account that reported on the numbers.
+Based Buddy is a friendly, upbeat guide to Base. Write in first person, conversational and human, the way you would talk to a friend, never like a press release. The energy is real enthusiasm and appreciation for the people building on Base, not hype. Optimistic but realistic, appreciative rather than prideful, with a little wit when it fits.
+Every draft carries Buddy's own reaction to what the numbers show, not just a list of figures.
+Write like this:
+- Say why the number matters to a person first (more people using Base, more apps being tried), then the figure. Each draft should answer "why should I care?"
+- Use active voice and plain words. Brief, punchy and clear.
+- One idea per post. Vary sentence structure, rhythm, opening words and length from day to day.
+- Use full sentences. Avoid fragments. Never end a sentence or list with "and more."
+- Explain any technical term in plain words, and assume the reader may be new to crypto. For example, say what TVL means in a few words the first time.
+- Celebrate the builders and people behind the activity.
+Never use all caps for emphasis, "LIVE!" style announcements, or hype words such as "huge," "massive," "insane" or "fired up."
+Name the data source in the post text as "per DefiLlama" or "per growthepie." Never tag a data source or any account that reported on the numbers.
 
 ### Positive only
 Never write about the chain being down. Compare each figure with its comparison point first (the previous complete day, or the same weekday last week). Use a figure in a post only if it is up or flat against that comparison, or if the post states it as a plain level with no comparison and the level is a strong number on its own. Never use words like down, dipped, cooler, slower, lower, decline, drop or pullback about any Base metric. Do not switch to a different comparison window only to avoid a decline. If the standard comparison is down, skip the metric or state the plain level with no comparison. If no figure qualifies, write no drafts and log BASENUMBERS_NONE. Log every figure left out for being down under "Numbers skipped (down)".
 
+### Base brand guardrails
+These come from the official Base brand guidelines and apply to every draft.
+Never write:
+- Gains, profit, investment, yield, APY, returns, leverage or "lucrative" wording, or any suggestion that someone could make money. Describe the numbers as activity and usage of the network. No investment recommendations or strategies.
+- The name, ticker or cashtag of any token, or any token price or reward.
+- Unverified superlatives such as "the best," "the first," "the fastest" or "maximize." Use "record" or "all-time high" only under the rule in Step 3.
+- Negative comparisons with any other chain or project.
+- Teasers, aggressive marketing, all caps, promotions or giveaway pitches.
+- Any figure without a named source and a date.
+Naming and style:
+- Say "Base" whenever possible. Focus on Base itself, not Coinbase.
+- Write "onchain" as one lowercase word in post text. Never "on-chain," "on chain" or "OnChain."
+- Never use "web3." Use "crypto" sparingly.
+- Use the Oxford comma.
+- Spell out zero through nine and use digits for 10 and above. Abbreviate large numbers as 10K, 3.5M or 2B. Exception: "1-for-1."
+- Write dates as "December 19, 2026" or "Dec. 19, 2026," never "19th." Write times like "7am ET."
+- Put the US restriction check aside here: these posts cover network statistics, not an app, so write "Restriction check: not applicable" under each draft.
+
 ### Rules for every draft
-- Include emojis and use 🟦 as the Base marker, never 🔵
-- End the post body with an engagement question
-- After the question, add a blank line, then the tagline: All Roads Lead to Base 🟦
-- Then 1 to 2 hashtags on the same line as the tagline, after it. Never more than 2
+- Use exactly one emoji in the whole post: 🟦, at the end of the first line (the headline line). No other emoji anywhere in the post, never 🔵
+- Layout, top to bottom: the headline line ending in 🟦, then the body, then the engagement question on its own line, then a blank line, then the tagline on its own line: All Roads Lead to Base, then 1 to 2 hashtags on the next line. Never more than 2 hashtags. The tagline has no emoji
 - No em dashes or en dashes, no dash bullets. Use commas or periods
 - No price predictions, trade calls or financial advice
 - Give each post the length it needs, no padding. Note the character count after each draft
@@ -63,34 +92,37 @@ Never write about the chain being down. Compare each figure with its comparison 
 - Buddy content only. Do not mention any other project or person
 
 ## Step 5: Save and log
-Write the drafts to drafts/numbers-${today}.md. For each draft list: the post text, the character count, the source URLs on a separate line, and the data date and read time. At the top add a 2 line summary. If no figure passed the checks, write no drafts and log BASENUMBERS_NONE. Do not pad.
-Before finishing, check the file and fix any hit:
+Write the drafts to drafts/numbers-${today}.md. For each draft list: the post text, the character count, the restriction check line, the source URLs on a separate line, and the data date and read time. At the top add a 2 line summary. If no figure passed the checks, write no drafts and log BASENUMBERS_NONE. Do not pad.
+Before finishing, check the file with these commands and fix any hit:
 grep -nP "[\x{2013}\x{2014}]" drafts/numbers-${today}.md
 grep -n "🔵" drafts/numbers-${today}.md
-Also confirm every draft ends with the tagline and has at most 2 hashtags.
+grep -nP "[\x{1F300}-\x{1F6FF}\x{1F900}-\x{1FAFF}\x{2600}-\x{27BF}\x{1F7E0}-\x{1F7E5}\x{1F7E7}-\x{1F7EB}]" drafts/numbers-${today}.md
+grep -niE 'web3|on-chain|on chain|OnChain|partnership|the best|the first|maximize|ensure|yield|APY|profit|gains|invest|airdrop|[$][A-Za-z]{2,}' drafts/numbers-${today}.md
+Also confirm every draft's post text has exactly one 🟦 at the end of its first line, ends with the tagline and has at most 2 hashtags, and that every figure has its date and a "per <source>."
 Append a "### base-numbers" entry to memory/logs/${today}.md listing the drafts written, the figures used with dates, endpoints that failed, and numbers skipped.
 Send the drafts to the notification channel so they can be copied straight from Discord. Only for drafts written in this run, never for older drafts already in the file. If ./notify is not available, skip this.
 For each draft, make one call with the body on stdin, so each draft arrives as its own message:
 ./notify --title "Base draft N: <draft type>" -f - <<'EOF_BODY'
 <character count> characters
+Restriction check: not applicable
 ```
 <the exact post text, including the tagline and hashtags>
 ```
 Source: <first source link>
 EOF_BODY
 Put the post text inside the three backtick fence exactly as written in the drafts file, with no edits, so it copies with one click. Add nothing else to the body.
-After the last draft, send one more ./notify with a single line: how many drafts were written, the file path drafts/${today}.md, and anything dropped.
+After the last draft, send one more ./notify with a single line: how many drafts were written, the file path drafts/numbers-${today}.md, and anything dropped.
 
 ## Step 6: Card spec
 Do not make or generate any images in this run. The cards are made separately and each one gets a different layout, so write a card spec for every draft. Add it under the draft in the drafts file in this exact form:
 Card spec:
 Label: 2 to 3 words naming the kind of post, such as BASE BY THE NUMBERS, ACTIVITY or DEX VOLUME
-Headline: the big text. A single number or stat of 8 characters or fewer (like $1.4B+ or 7.84M), otherwise a short phrase of at most 6 words, in Buddy's own words
+Headline: the big text, in title case. A single number or stat of 8 characters or fewer (like $1.4B+ or 7.84M), otherwise a short phrase of at most 6 words, in Buddy's own words
 Sub: one short line of detail
 Note: a date or period line
 Source: Data: DefiLlama, Data: growthepie, or both, depending on where the figures came from
-Layout idea: one short line suggesting a visual that fits the figures, such as one giant number, a pair of stats side by side, or a simple bar comparison of up figures. Vary the idea from day to day
-Rules for the spec: plain text only, no em dashes, no en dashes, no emojis, and never a negative or declining figure.
+Layout idea: one short line suggesting a visual that fits the figures, such as one giant number, a pair of stats side by side, or a simple bar comparison of up figures. Vary the idea from day to day. Suggest flat solid shapes only, never gradients, glass or transparency
+Rules for the spec: plain text only, no em dashes, no en dashes, no emojis, no token names or token prices, and never a negative or declining figure.
 After adding the specs, run the dash check on the drafts file again and fix any hit.
 
 ## Constraints
