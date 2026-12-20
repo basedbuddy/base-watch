@@ -1,1 +1,1 @@
-2 drafts written in drafts/numbers-2026-12-19.md. Dropped: DEX 24h (down), DAA (sanity >50%).
+1 draft written: drafts/numbers-2026-12-20.md. Dropped: Dec 19 transactions and active addresses (down vs Dec 18).
