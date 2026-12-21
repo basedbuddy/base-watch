@@ -1,1 +1,1 @@
-1 draft written: drafts/numbers-2026-12-20.md. Dropped: Dec 19 transactions and active addresses (down vs Dec 18).
+base-numbers: 2 drafts written in drafts/numbers-2026-12-21.md. Dropped for being down: 24h DEX volume, daily active addresses.

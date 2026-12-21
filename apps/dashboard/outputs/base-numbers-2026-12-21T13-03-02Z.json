@@ -1,0 +1,79 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-numbers",
+        "description": "Skill output"
+      },
+      "children": [
+        "drafts_text",
+        "sep",
+        "dropped_heading",
+        "dropped_alert",
+        "dropped_stack"
+      ]
+    },
+    "drafts_text": {
+      "type": "Text",
+      "props": {
+        "text": "2 drafts written in drafts/numbers-2026-12-21.md.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "dropped_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Dropped metrics",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "dropped_alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Dropped for being down",
+        "message": "24h DEX volume and daily active addresses were excluded.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "dropped_stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badge_dex",
+        "badge_daa"
+      ]
+    },
+    "badge_dex": {
+      "type": "Badge",
+      "props": {
+        "text": "24h DEX volume",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "badge_daa": {
+      "type": "Badge",
+      "props": {
+        "text": "daily active addresses",
+        "variant": "outline"
+      },
+      "children": []
+    }
+  }
+}
