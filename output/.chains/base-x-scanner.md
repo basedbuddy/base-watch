@@ -1,1 +1,1 @@
-1 draft written in drafts/2026-12-20.md (community post only). All 4 X feeds failed, no news within 36h. BASEWATCH_THIN.
+2 drafts written in drafts/2026-12-21.md (BASEWATCH_THIN). Dropped: private credit early-access teaser, token and Solana-comparison posts, items older than 36h.
