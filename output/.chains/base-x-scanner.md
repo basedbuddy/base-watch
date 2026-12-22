@@ -1,1 +1,1 @@
-2 drafts written in drafts/2026-12-21.md (BASEWATCH_THIN). Dropped: private credit early-access teaser, token and Solana-comparison posts, items older than 36h.
+3 drafts written in drafts/2026-12-22.md (BASEWATCH_THIN). Feeds failed: base, baseposting, jessepollak. Dropped: unverified superlative post, items older than 36h.

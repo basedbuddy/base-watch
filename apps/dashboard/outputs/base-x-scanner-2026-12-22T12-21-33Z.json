@@ -1,0 +1,80 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner",
+        "description": "Skill output for 2026-12-22"
+      },
+      "children": [
+        "tag",
+        "drafts_stat",
+        "sep1",
+        "status_heading",
+        "feeds_alert",
+        "dropped_alert",
+        "sep2",
+        "note"
+      ]
+    },
+    "tag": {
+      "type": "Badge",
+      "props": {
+        "text": "BASEWATCH_THIN",
+        "variant": "outline"
+      }
+    },
+    "drafts_stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Drafts written",
+        "value": "3",
+        "trend": "neutral"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "status_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Run status",
+        "level": "h3"
+      }
+    },
+    "feeds_alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Feeds failed",
+        "message": "base, baseposting, jessepollak",
+        "type": "warning"
+      }
+    },
+    "dropped_alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Dropped",
+        "message": "Unverified superlative post; items older than 36h",
+        "type": "info"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "note": {
+      "type": "Text",
+      "props": {
+        "text": "Draft contents were not included in the input, so they are not transcribed here. Source: drafts/2026-12-22.md.",
+        "variant": "muted"
+      }
+    }
+  }
+}
