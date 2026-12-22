@@ -1,1 +1,1 @@
-base-numbers: 2 drafts written in drafts/numbers-2026-12-21.md. Dropped for being down: 24h DEX volume, daily active addresses.
+2 drafts written in drafts/numbers-2026-12-22.md. Dropped: daily active addresses (unstable series), and TVL, stablecoin, and transaction changes (down vs prior day), kept as plain levels only.
