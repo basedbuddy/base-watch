@@ -1,1 +1,1 @@
-3 drafts written in drafts/2026-12-22.md (BASEWATCH_THIN). Feeds failed: base, baseposting, jessepollak. Dropped: unverified superlative post, items older than 36h.
+1 draft written in drafts/2026-12-23.md. All 4 X feeds failed and no news found within 36h, so only a community post.

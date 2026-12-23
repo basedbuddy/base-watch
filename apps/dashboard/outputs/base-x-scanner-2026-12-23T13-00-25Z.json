@@ -1,0 +1,114 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner",
+        "description": "2026-12-23"
+      },
+      "children": [
+        "stack"
+      ]
+    },
+    "stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "stat_drafts",
+        "stat_feeds",
+        "alert_feeds",
+        "alert_news",
+        "sep1",
+        "sources_heading",
+        "sources_text",
+        "sep2",
+        "draft_heading",
+        "draft_badge",
+        "alert_missing"
+      ]
+    },
+    "stat_drafts": {
+      "type": "Stat",
+      "props": {
+        "label": "Drafts written",
+        "value": "1"
+      }
+    },
+    "stat_feeds": {
+      "type": "Stat",
+      "props": {
+        "label": "X feeds failed",
+        "value": "4 of 4"
+      }
+    },
+    "alert_feeds": {
+      "type": "Alert",
+      "props": {
+        "title": "All X feeds failed",
+        "message": "All 4 X feeds failed.",
+        "type": "error"
+      }
+    },
+    "alert_news": {
+      "type": "Alert",
+      "props": {
+        "title": "No news found",
+        "message": "No news found within the last 36 hours.",
+        "type": "info"
+      }
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "sources_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Sources",
+        "level": "h3"
+      }
+    },
+    "sources_text": {
+      "type": "Text",
+      "props": {
+        "text": "Only one source was available: a community post.",
+        "variant": "body"
+      }
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "draft_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Draft",
+        "level": "h3"
+      }
+    },
+    "draft_badge": {
+      "type": "Badge",
+      "props": {
+        "text": "drafts/2026-12-23.md",
+        "variant": "outline"
+      }
+    },
+    "alert_missing": {
+      "type": "Alert",
+      "props": {
+        "title": "Draft content not included",
+        "message": "Only the draft's file location was provided. Its body could not be transcribed into this spec.",
+        "type": "warning"
+      }
+    }
+  }
+}
