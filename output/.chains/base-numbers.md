@@ -1,1 +1,1 @@
-2 drafts written in drafts/numbers-2026-12-22.md. Dropped: daily active addresses (unstable series), and TVL, stablecoin, and transaction changes (down vs prior day), kept as plain levels only.
+base-numbers: 2 drafts written in drafts/numbers-2026-12-23.md. Dropped: TVL (down vs prior day), daily active addresses (unstable series).
