@@ -1,0 +1,87 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "Base drafts ready",
+        "description": "Skill: base-x-scanner"
+      },
+      "children": [
+        "status",
+        "sep1",
+        "draftsTable",
+        "dropped",
+        "sep2",
+        "failures"
+      ]
+    },
+    "status": {
+      "type": "Text",
+      "props": {
+        "text": "4 drafts written in drafts/2026-12-24.md (upgrades recap, 3Jane, Base Batches question, Christmas Eve community).",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "draftsTable": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "#",
+          "Draft"
+        ],
+        "rows": [
+          [
+            "1",
+            "Upgrades recap"
+          ],
+          [
+            "2",
+            "3Jane"
+          ],
+          [
+            "3",
+            "Base Batches question"
+          ],
+          [
+            "4",
+            "Christmas Eve community"
+          ]
+        ]
+      },
+      "children": []
+    },
+    "dropped": {
+      "type": "Text",
+      "props": {
+        "text": "Dropped: Steakhouse lending vaults.",
+        "variant": "muted"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "failures": {
+      "type": "Alert",
+      "props": {
+        "title": "3 of 4 feeds failed",
+        "type": "warning"
+      },
+      "children": []
+    }
+  }
+}
