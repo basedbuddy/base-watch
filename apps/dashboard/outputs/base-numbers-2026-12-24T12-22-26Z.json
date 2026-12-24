@@ -1,0 +1,51 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-numbers",
+        "description": "2026-12-24"
+      },
+      "children": [
+        "alert",
+        "sep",
+        "scope",
+        "excluded"
+      ]
+    },
+    "alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Source content missing",
+        "message": "The contents of drafts/numbers-2026-12-24.md were not provided, so no draft data has been transcribed. Re-run the conversion with the file contents to populate this card.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "scope": {
+      "type": "Text",
+      "props": {
+        "text": "Expected input: 2 drafts from base-numbers.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "excluded": {
+      "type": "Text",
+      "props": {
+        "text": "Excluded at request: DEX 24h volume (down); daily active addresses (down, unstable).",
+        "variant": "muted"
+      },
+      "children": []
+    }
+  }
+}

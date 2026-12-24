@@ -1,1 +1,1 @@
-base-numbers: 2 drafts written in drafts/numbers-2026-12-23.md. Dropped: TVL (down vs prior day), daily active addresses (unstable series).
+2 drafts written in drafts/numbers-2026-12-24.md. Dropped: DEX 24h volume (down), daily active addresses (down, unstable).
