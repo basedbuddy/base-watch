@@ -33,15 +33,15 @@
     "last_error": null
   },
   "base-x-scanner": {
-    "last_status": "dispatched",
-    "last_success": "2026-12-23T13:00:35Z",
-    "total_runs": 29,
-    "total_successes": 29,
+    "last_status": "success",
+    "last_success": "2026-12-24T12:22:57Z",
+    "total_runs": 30,
+    "total_successes": 30,
     "total_failures": 0,
     "consecutive_failures": 0,
     "success_rate": 1,
     "last_error": null,
-    "last_quality_score": 2,
+    "last_quality_score": 3,
     "last_dispatch": "2026-12-24T12:21:04Z"
   },
   "base-numbers": {
