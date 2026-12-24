@@ -33,7 +33,7 @@
     "last_error": null
   },
   "base-x-scanner": {
-    "last_status": "success",
+    "last_status": "dispatched",
     "last_success": "2026-12-23T13:00:35Z",
     "total_runs": 29,
     "total_successes": 29,
@@ -42,10 +42,10 @@
     "success_rate": 1,
     "last_error": null,
     "last_quality_score": 2,
-    "last_dispatch": "2026-12-23T12:59:19Z"
+    "last_dispatch": "2026-12-24T12:21:04Z"
   },
   "base-numbers": {
-    "last_status": "success",
+    "last_status": "dispatched",
     "last_success": "2026-12-23T13:00:49Z",
     "total_runs": 26,
     "total_successes": 26,
@@ -54,6 +54,6 @@
     "success_rate": 1,
     "last_error": null,
     "last_quality_score": 3,
-    "last_dispatch": "2026-12-23T12:59:19Z"
+    "last_dispatch": "2026-12-24T12:21:04Z"
   }
 }
