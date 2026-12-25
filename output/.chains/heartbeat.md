@@ -1,13 +1,11 @@
 HEARTBEAT_OK · STATUS_PAGE=OK
 
-All three enabled skills are healthy, so I sent no notification.
-
-- **Skills:** base-x-scanner, base-numbers and heartbeat all show success with 0 consecutive failures and a 100% success rate. Their last runs were on 2026-12-23, within the last 24 hours.
-- **Repo and memory:** there are no open PRs, no urgent issues and no open memory issues. Nothing in memory is flagged for follow-up.
-- **Token pulse:** I left this section out because there is no token-report file.
-- **Next run:** base-x-scanner at 12:00 UTC.
+- **Fleet:** The 3 enabled skills (base-x-scanner, base-numbers, heartbeat) all succeeded on their last runs, on 2026-12-24. None has any consecutive failures, and none is stuck.
+- **Repo and memory:** No open PRs and no urgent issues. The issue tracker is empty and nothing in memory needs follow-up.
+- **Not applicable:** There are no token-report files, so I left out the Token pulse section.
+- **Notification:** I sent none, because nothing needed attention.
 
 ## Summary
-- Rewrote `docs/status.md` with Overall 🟢 OK, Updated 2026-12-24 08:13 UTC and the refreshed skill table.
-- Created `memory/logs/2026-12-24.md` with the `### heartbeat` entry.
+- Rewrote `docs/status.md` with Updated set to 2026-12-25 08:55 UTC. The next scheduled run is base-x-scanner at 12:00 UTC.
+- Created `memory/logs/2026-12-25.md` with the heartbeat entry.
 - No follow-up needed.
