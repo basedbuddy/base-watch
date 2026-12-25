@@ -1,1 +1,1 @@
-2 drafts written in drafts/numbers-2026-12-24.md. Dropped: DEX 24h volume (down), daily active addresses (down, unstable).
+2 drafts written in drafts/numbers-2026-12-25.md. Dropped: daily active addresses (down vs same weekday, unstable series).
