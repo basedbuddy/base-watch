@@ -1,17 +1,11 @@
 {
   "skill": "base-x-scanner",
-  "last_analyzed": "2026-12-25T12:55:38Z",
+  "last_analyzed": "2026-12-26T12:10:04Z",
   "quality_score": 3,
-  "assessment": "Completed the scan and reported a draft written plus a no-new-findings result, but the summary is thin: it does not name the three failed feeds, so the 'nothing new in 36h' claim covers only the feeds that succeeded.",
+  "assessment": "Completed the scan and reported two drafts, drops, and failed feeds transparently, but the drafts themselves are not shown, so their sourcing and quality cannot be checked from this summary.",
   "flags": [],
   "avg_score": 2.77,
   "history": [
-    {
-      "date": "2026-12-01",
-      "score": 3,
-      "ts": "2026-12-01T00:28:00Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-12-01",
       "score": 2,
@@ -184,6 +178,12 @@
       "date": "2026-12-25",
       "score": 3,
       "ts": "2026-12-25T12:55:38Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-26",
+      "score": 3,
+      "ts": "2026-12-26T12:10:04Z",
       "harness": "claude"
     }
   ]

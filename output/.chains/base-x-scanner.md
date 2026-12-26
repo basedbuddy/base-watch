@@ -1,1 +1,1 @@
-base-x-scanner: 1 draft written in drafts/2026-12-25.md. Nothing new in 36h; 3 feeds failed.
+2 drafts written in drafts/2026-12-26.md. Dropped: bullpen trading game, SPY x402 post (brand rules), unsourced inference count. Feeds failed: buildonbase, baseposting.

@@ -1,0 +1,133 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner",
+        "description": "Skill output for 2026-12-26"
+      },
+      "children": [
+        "drafts_stat",
+        "sep1",
+        "dropped_heading",
+        "dropped_stack",
+        "dropped_alert",
+        "sep2",
+        "failed_heading",
+        "failed_alert",
+        "sep3",
+        "drafts_note"
+      ]
+    },
+    "drafts_stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Drafts written",
+        "value": "2"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "dropped_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Dropped",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "dropped_stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "dropped_1",
+        "dropped_2",
+        "dropped_3"
+      ]
+    },
+    "dropped_1": {
+      "type": "Badge",
+      "props": {
+        "text": "Bullpen trading game",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "dropped_2": {
+      "type": "Badge",
+      "props": {
+        "text": "SPY x402 post (brand rules)",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "dropped_3": {
+      "type": "Badge",
+      "props": {
+        "text": "Unsourced inference count",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "dropped_alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Dropped items",
+        "message": "Bullpen trading game, SPY x402 post (dropped under brand rules), and unsourced inference count were removed from the output.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "failed_heading": {
+      "type": "Heading",
+      "props": {
+        "text": "Failed feeds",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "failed_alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Feeds failed",
+        "message": "buildonbase and baseposting failed to return data.",
+        "type": "error"
+      },
+      "children": []
+    },
+    "sep3": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "drafts_note": {
+      "type": "Alert",
+      "props": {
+        "title": "Draft contents not included",
+        "message": "The input references 2 drafts in drafts/2026-12-26.md, but their text was not provided, so they could not be transcribed into this spec.",
+        "type": "info"
+      },
+      "children": []
+    }
+  }
+}
