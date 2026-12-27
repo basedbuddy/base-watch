@@ -1,1 +1,1 @@
-2 drafts written in drafts/2026-12-26.md. Dropped: bullpen trading game, SPY x402 post (brand rules), unsourced inference count. Feeds failed: buildonbase, baseposting.
+1 draft written in drafts/2026-12-27.md. All 4 X feeds failed and search found nothing in 36h, so no news drafts. BASEWATCH_THIN.
