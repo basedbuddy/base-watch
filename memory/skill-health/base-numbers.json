@@ -1,10 +1,12 @@
 {
   "skill": "base-numbers",
-  "last_analyzed": "2026-12-26T12:09:49Z",
-  "quality_score": 3,
-  "assessment": "Completed the core job: wrote one draft and transparently reported which metrics were dropped and why, with no invented figures, though the draft content itself is not shown and cannot be verified from this output.",
-  "flags": [],
-  "avg_score": 2.83,
+  "last_analyzed": "2026-12-27T14:29:13Z",
+  "quality_score": 2,
+  "assessment": "Reports a completed run and a draft path but includes no draft content, figures, or sources, so the output itself cannot be verified or judged for substance.",
+  "flags": [
+    "low_quality"
+  ],
+  "avg_score": 2.8,
   "history": [
     {
       "date": "2026-12-01",
@@ -178,6 +180,12 @@
       "date": "2026-12-26",
       "score": 3,
       "ts": "2026-12-26T12:09:49Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-27",
+      "score": 2,
+      "ts": "2026-12-27T14:29:13Z",
       "harness": "claude"
     }
   ]

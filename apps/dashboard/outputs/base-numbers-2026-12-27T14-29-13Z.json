@@ -1,0 +1,69 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-numbers"
+      },
+      "children": [
+        "summary",
+        "sep",
+        "dropHeading",
+        "dropTable"
+      ]
+    },
+    "summary": {
+      "type": "Text",
+      "props": {
+        "text": "1 draft written in drafts/numbers-2026-12-27.md",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "dropHeading": {
+      "type": "Heading",
+      "props": {
+        "text": "Dropped (down)",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "dropTable": {
+      "type": "Table",
+      "props": {
+        "columns": [
+          "Metric",
+          "Direction"
+        ],
+        "rows": [
+          [
+            "Stablecoins",
+            "Down"
+          ],
+          [
+            "DEX 24h",
+            "Down"
+          ],
+          [
+            "Transactions",
+            "Down"
+          ],
+          [
+            "Active addresses",
+            "Down"
+          ]
+        ]
+      },
+      "children": []
+    }
+  }
+}

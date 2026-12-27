@@ -1,1 +1,1 @@
-1 draft written in drafts/numbers-2026-12-26.md. Dropped: transactions, daily active addresses, DEX 24h (below comparison points).
+base-numbers: 1 draft written in drafts/numbers-2026-12-27.md. Dropped (down): stablecoins, DEX 24h, transactions, active addresses.
