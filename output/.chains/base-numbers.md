@@ -1,1 +1,1 @@
-base-numbers: 1 draft written in drafts/numbers-2026-12-27.md. Dropped (down): stablecoins, DEX 24h, transactions, active addresses.
+base-numbers: 1 draft written, drafts/numbers-2026-12-28.md. Dropped for being down: TVL, stablecoins, transactions, active addresses.

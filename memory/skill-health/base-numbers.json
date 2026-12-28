@@ -1,19 +1,11 @@
 {
   "skill": "base-numbers",
-  "last_analyzed": "2026-12-27T14:29:13Z",
-  "quality_score": 2,
-  "assessment": "Reports a completed run and a draft path but includes no draft content, figures, or sources, so the output itself cannot be verified or judged for substance.",
-  "flags": [
-    "low_quality"
-  ],
+  "last_analyzed": "2026-12-28T21:41:59Z",
+  "quality_score": 3,
+  "assessment": "Completed the job with one draft at the expected path dated today and honestly reported four dropped metrics (TVL, stablecoins, transactions, active addresses), but the draft itself is not shown, so its content cannot be verified.",
+  "flags": [],
   "avg_score": 2.8,
   "history": [
-    {
-      "date": "2026-12-01",
-      "score": 3,
-      "ts": "2026-12-01T00:53:17Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-12-01",
       "score": 3,
@@ -186,6 +178,12 @@
       "date": "2026-12-27",
       "score": 2,
       "ts": "2026-12-27T14:29:13Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-28",
+      "score": 3,
+      "ts": "2026-12-28T21:41:59Z",
       "harness": "claude"
     }
   ]

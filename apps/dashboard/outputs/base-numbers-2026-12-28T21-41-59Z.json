@@ -1,0 +1,86 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-numbers"
+      },
+      "children": [
+        "draftText",
+        "sep",
+        "droppedHeading",
+        "droppedStack"
+      ]
+    },
+    "draftText": {
+      "type": "Text",
+      "props": {
+        "text": "1 draft written: drafts/numbers-2026-12-28.md",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "droppedHeading": {
+      "type": "Heading",
+      "props": {
+        "text": "Dropped for being down",
+        "level": "h3"
+      },
+      "children": []
+    },
+    "droppedStack": {
+      "type": "Stack",
+      "props": {
+        "direction": "horizontal",
+        "gap": "sm"
+      },
+      "children": [
+        "badgeTvl",
+        "badgeStablecoins",
+        "badgeTransactions",
+        "badgeActiveAddresses"
+      ]
+    },
+    "badgeTvl": {
+      "type": "Badge",
+      "props": {
+        "text": "TVL",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "badgeStablecoins": {
+      "type": "Badge",
+      "props": {
+        "text": "Stablecoins",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "badgeTransactions": {
+      "type": "Badge",
+      "props": {
+        "text": "Transactions",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "badgeActiveAddresses": {
+      "type": "Badge",
+      "props": {
+        "text": "Active addresses",
+        "variant": "destructive"
+      },
+      "children": []
+    }
+  }
+}
