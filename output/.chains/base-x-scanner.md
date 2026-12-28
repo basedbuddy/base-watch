@@ -1,1 +1,1 @@
-1 draft written in drafts/2026-12-27.md. All 4 X feeds failed and search found nothing in 36h, so no news drafts. BASEWATCH_THIN.
+1 draft written in drafts/2026-12-28.md. BASEWATCH_THIN: all 4 feeds empty, no news in last 36h.

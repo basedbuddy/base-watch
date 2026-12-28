@@ -1,0 +1,100 @@
+{
+  "root": "card-main",
+  "state": {},
+  "elements": {
+    "card-main": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner",
+        "description": "Scanner status report for 2026-12-28"
+      },
+      "children": [
+        "stack-main"
+      ]
+    },
+    "stack-main": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "badge-status",
+        "alert-thin",
+        "stat-row",
+        "separator-1",
+        "text-draft",
+        "text-missing"
+      ]
+    },
+    "badge-status": {
+      "type": "Badge",
+      "props": {
+        "text": "BASEWATCH_THIN",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "alert-thin": {
+      "type": "Alert",
+      "props": {
+        "title": "BASEWATCH_THIN",
+        "message": "All 4 feeds are empty. No news in the last 36 hours.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "stat-row": {
+      "type": "Grid",
+      "props": {
+        "columns": 2,
+        "gap": "md"
+      },
+      "children": [
+        "stat-feeds",
+        "stat-news"
+      ]
+    },
+    "stat-feeds": {
+      "type": "Stat",
+      "props": {
+        "label": "Feeds with content",
+        "value": "0 of 4",
+        "trend": "neutral"
+      },
+      "children": []
+    },
+    "stat-news": {
+      "type": "Stat",
+      "props": {
+        "label": "News items (last 36h)",
+        "value": "0",
+        "trend": "neutral"
+      },
+      "children": []
+    },
+    "separator-1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "text-draft": {
+      "type": "Text",
+      "props": {
+        "text": "Draft written: drafts/2026-12-28.md (1 draft).",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "text-missing": {
+      "type": "Text",
+      "props": {
+        "text": "Note: The draft file's contents were not included in the skill output provided, so they could not be transcribed here. Provide the file contents to generate a complete spec.",
+        "variant": "muted"
+      },
+      "children": []
+    }
+  }
+}
