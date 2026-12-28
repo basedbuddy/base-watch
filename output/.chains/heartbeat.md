@@ -1,12 +1,11 @@
-HEARTBEAT_OK · STATUS_PAGE=OK
+HEARTBEAT_OK · STATUS_PAGE=OK. Nothing needs attention, so I sent no notification.
 
-- **Skills:** All 3 enabled skills (base-x-scanner, base-numbers, heartbeat) last succeeded on 2026-12-26. None has a failure, and none is stuck or overdue. The latest successes are under 48h old, so none is past twice its daily interval.
-- **PRs and issues:** There are no open PRs and no urgent issues. `memory/issues/INDEX.md` lists no open issues.
-- **Memory:** Nothing in `memory/MEMORY.md` is flagged for follow-up.
-- **Token pulse:** I left the section out because there is no `token-report-*.md`.
-- **Notification:** I sent none, since nothing needed attention.
+- **Skills:** all three enabled skills (base-x-scanner, base-numbers, heartbeat) last succeeded about 21 hours ago, with 0 consecutive failures and a 100% success rate.
+- **Repo:** there are no open PRs and no urgent issues.
+- **Memory:** `memory/issues/INDEX.md` has no open issues, and nothing in memory is flagged for follow-up.
+- **Token pulse:** there is no token report on disk, so I left that section off the status page.
 
 ## Summary
-- Rewrote `docs/status.md`: overall 🟢 OK, updated 2026-12-27 14:28 UTC, next run heartbeat at 08:00 UTC.
-- Created `memory/logs/2026-12-27.md` with the `### heartbeat` entry.
-- No follow-up needed.
+- Rewrote `docs/status.md` with Overall 🟢 OK, Updated 2026-12-28 11:14 UTC, and the next run as base-x-scanner and base-numbers at 12:00 UTC. The old page showed 12-26 run times, so the skill table now uses the 12-27 times from `cron-state.json`.
+- Created `memory/logs/2026-12-28.md` with the heartbeat entry.
+- Nothing needs follow-up.
