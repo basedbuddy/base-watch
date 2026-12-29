@@ -1,0 +1,70 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner",
+        "description": "Skill run status"
+      },
+      "children": [
+        "heading",
+        "status",
+        "draft",
+        "feeds",
+        "news",
+        "alert"
+      ]
+    },
+    "heading": {
+      "type": "Heading",
+      "props": {
+        "text": "base-x-scanner",
+        "level": "h2"
+      },
+      "children": []
+    },
+    "status": {
+      "type": "Badge",
+      "props": {
+        "text": "BASEWATCH_THIN",
+        "variant": "outline"
+      },
+      "children": []
+    },
+    "draft": {
+      "type": "Text",
+      "props": {
+        "text": "1 draft written in drafts/2026-12-29.md",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "feeds": {
+      "type": "Stat",
+      "props": {
+        "label": "X feeds failed",
+        "value": "4"
+      },
+      "children": []
+    },
+    "news": {
+      "type": "Text",
+      "props": {
+        "text": "No news within 36h.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Thin output",
+        "message": "All 4 X feeds failed. No news within 36h.",
+        "type": "warning"
+      },
+      "children": []
+    }
+  }
+}
