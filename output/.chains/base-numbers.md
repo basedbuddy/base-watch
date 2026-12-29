@@ -1,1 +1,1 @@
-base-numbers: 1 draft written, drafts/numbers-2026-12-28.md. Dropped for being down: TVL, stablecoins, transactions, active addresses.
+2 drafts written in drafts/numbers-2026-12-29.md. Dropped for being down: TVL, stablecoin day-over-day change, same-weekday activity changes.
