@@ -1,0 +1,96 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner"
+      },
+      "children": [
+        "stack"
+      ]
+    },
+    "stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "draft_summary",
+        "draft_stat",
+        "draft_badge",
+        "sep1",
+        "feeds_alert",
+        "news_alert",
+        "sep2",
+        "basewatch_badge"
+      ]
+    },
+    "draft_summary": {
+      "type": "Text",
+      "props": {
+        "text": "1 draft written in drafts/2026-12-30.md (community post).",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "draft_stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Drafts written",
+        "value": "1"
+      },
+      "children": []
+    },
+    "draft_badge": {
+      "type": "Badge",
+      "props": {
+        "text": "Community post",
+        "variant": "secondary"
+      },
+      "children": []
+    },
+    "sep1": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "feeds_alert": {
+      "type": "Alert",
+      "props": {
+        "title": "Feeds",
+        "message": "Feeds all failed.",
+        "type": "error"
+      },
+      "children": []
+    },
+    "news_alert": {
+      "type": "Alert",
+      "props": {
+        "title": "News",
+        "message": "No news within 36h.",
+        "type": "warning"
+      },
+      "children": []
+    },
+    "sep2": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "basewatch_badge": {
+      "type": "Badge",
+      "props": {
+        "text": "BASEWATCH_THIN",
+        "variant": "outline"
+      },
+      "children": []
+    }
+  }
+}
