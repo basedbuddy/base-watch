@@ -1,1 +1,1 @@
-2 drafts written in drafts/numbers-2026-12-29.md. Dropped for being down: TVL, stablecoin day-over-day change, same-weekday activity changes.
+base-numbers: 2 drafts written in drafts/numbers-2026-12-30.md. Dropped: TVL (down 0.06%).

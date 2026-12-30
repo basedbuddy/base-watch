@@ -1,0 +1,49 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-numbers"
+      },
+      "children": [
+        "drafts",
+        "sep",
+        "dropped-badge",
+        "dropped"
+      ]
+    },
+    "drafts": {
+      "type": "Text",
+      "props": {
+        "text": "2 drafts written in drafts/numbers-2026-12-30.md.",
+        "variant": "body"
+      },
+      "children": []
+    },
+    "sep": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      },
+      "children": []
+    },
+    "dropped-badge": {
+      "type": "Badge",
+      "props": {
+        "text": "Dropped",
+        "variant": "destructive"
+      },
+      "children": []
+    },
+    "dropped": {
+      "type": "Text",
+      "props": {
+        "text": "TVL (down 0.06%)",
+        "variant": "body"
+      },
+      "children": []
+    }
+  }
+}
