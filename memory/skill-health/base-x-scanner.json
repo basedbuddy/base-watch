@@ -1,20 +1,13 @@
 {
   "skill": "base-x-scanner",
-  "last_analyzed": "2026-12-30T16:30:34Z",
+  "last_analyzed": "2026-12-31T18:14:14Z",
   "quality_score": 2,
-  "assessment": "A draft was written, but all feeds failed and there was no news within 36h, so the post has no fresh sourced material behind it and the scan is thin.",
+  "assessment": "Scan failed on all feeds and found no news, yet a community draft was still written with no shown sourcing, so the run is low-value and unverifiable.",
   "flags": [
-    "stale_data",
     "low_quality"
   ],
-  "avg_score": 2.73,
+  "avg_score": 2.7,
   "history": [
-    {
-      "date": "2026-12-01",
-      "score": 3,
-      "ts": "2026-12-01T14:00:58Z",
-      "harness": "claude"
-    },
     {
       "date": "2026-12-02",
       "score": 3,
@@ -187,6 +180,12 @@
       "date": "2026-12-30",
       "score": 2,
       "ts": "2026-12-30T16:30:34Z",
+      "harness": "claude"
+    },
+    {
+      "date": "2026-12-31",
+      "score": 2,
+      "ts": "2026-12-31T18:14:14Z",
       "harness": "claude"
     }
   ]

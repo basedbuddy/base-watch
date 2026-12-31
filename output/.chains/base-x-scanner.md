@@ -1,1 +1,1 @@
-1 draft written in drafts/2026-12-30.md (community post). Feeds all failed, no news within 36h. BASEWATCH_THIN.
+1 draft written in drafts/2026-12-31.md (community post). All feeds failed, no news found within 36h. BASEWATCH_THIN.

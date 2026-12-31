@@ -1,0 +1,46 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner"
+      },
+      "children": [
+        "draft",
+        "sep",
+        "feeds",
+        "status"
+      ]
+    },
+    "draft": {
+      "type": "Text",
+      "props": {
+        "text": "1 draft written in drafts/2026-12-31.md (community post).",
+        "variant": "body"
+      }
+    },
+    "sep": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "feeds": {
+      "type": "Alert",
+      "props": {
+        "title": "Feeds",
+        "message": "All feeds failed. No news found within 36h.",
+        "type": "warning"
+      }
+    },
+    "status": {
+      "type": "Badge",
+      "props": {
+        "text": "BASEWATCH_THIN",
+        "variant": "outline"
+      }
+    }
+  }
+}
