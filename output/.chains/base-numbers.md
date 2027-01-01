@@ -1,1 +1,1 @@
-2 drafts written in drafts/numbers-2026-12-31.md. Dropped: TVL and stablecoins (down on Dec. 30).
+2 drafts written in drafts/numbers-2027-01-01.md. Dropped: DEX 24h volume (down vs prior 24h).
