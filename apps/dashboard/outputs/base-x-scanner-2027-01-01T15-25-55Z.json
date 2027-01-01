@@ -1,0 +1,81 @@
+{
+  "root": "card",
+  "state": {},
+  "elements": {
+    "card": {
+      "type": "Card",
+      "props": {
+        "title": "base-x-scanner"
+      },
+      "children": [
+        "stack"
+      ]
+    },
+    "stack": {
+      "type": "Stack",
+      "props": {
+        "direction": "vertical",
+        "gap": "md"
+      },
+      "children": [
+        "draft_stat",
+        "draft_path",
+        "feeds_stat",
+        "sep",
+        "feeds_alert",
+        "news_alert",
+        "nothing_drafted"
+      ]
+    },
+    "draft_stat": {
+      "type": "Stat",
+      "props": {
+        "label": "Drafts written",
+        "value": "1"
+      }
+    },
+    "draft_path": {
+      "type": "Badge",
+      "props": {
+        "text": "drafts/2027-01-01.md",
+        "variant": "outline"
+      }
+    },
+    "feeds_stat": {
+      "type": "Stat",
+      "props": {
+        "label": "X feeds failed",
+        "value": "4 of 4"
+      }
+    },
+    "sep": {
+      "type": "Separator",
+      "props": {
+        "orientation": "horizontal"
+      }
+    },
+    "feeds_alert": {
+      "type": "Alert",
+      "props": {
+        "title": "X feeds failed",
+        "message": "All four X feeds failed.",
+        "type": "error"
+      }
+    },
+    "news_alert": {
+      "type": "Alert",
+      "props": {
+        "title": "No recent news",
+        "message": "No news was dated within 36h.",
+        "type": "warning"
+      }
+    },
+    "nothing_drafted": {
+      "type": "Text",
+      "props": {
+        "text": "Nothing else was drafted, so no other output was produced.",
+        "variant": "body"
+      }
+    }
+  }
+}
